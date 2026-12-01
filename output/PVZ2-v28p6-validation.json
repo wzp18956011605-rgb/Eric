@@ -1,0 +1,124 @@
+{
+  "version": "28.6",
+  "new_cart_source_sha256": "d566bf279c82838e89c3b7f4708e60f1325323b85fb9fc0c8c93a94c17d5832a",
+  "upgrade_base": "28.5",
+  "restored_camp_world_icon_byte_identical_to28p4": true,
+  "approved_day_night_original_png_sha256": {
+    "DAY": "c821d817b2554f9f66f71c785e52870472ddb77104dc357744a8fef65e986adb",
+    "NIGHT": "e6a8e55676366730c017670fbebf276f5ceb11be4b64cb48ef6abc02be526d33"
+  },
+  "grid_native_x": [
+    1068,
+    1232,
+    1397,
+    1561,
+    1725,
+    1890,
+    2054,
+    2218,
+    2383,
+    2547
+  ],
+  "grid_native_y": [
+    395,
+    592,
+    789,
+    985,
+    1182,
+    1379
+  ],
+  "source_registration": {
+    "DAY": {
+      "source_x": [
+        0,
+        404.84806280070904,
+        551,
+        638,
+        724,
+        810,
+        897,
+        983,
+        1070,
+        1156,
+        1243,
+        1330,
+        2011
+      ],
+      "source_y": [
+        0,
+        197,
+        294,
+        389,
+        487,
+        584,
+        687,
+        782
+      ],
+      "tent_uniform_scale": [
+        1.9636996519144705,
+        1.9641943734015346
+      ],
+      "maximum_tent_scale_anisotropy_percent": 0.025186992375270112
+    },
+    "NIGHT": {
+      "source_x": [
+        0,
+        404.84806280070904,
+        551,
+        638,
+        724,
+        810,
+        896,
+        982,
+        1070,
+        1156,
+        1242,
+        1329,
+        2011
+      ],
+      "source_y": [
+        0,
+        197,
+        294,
+        389,
+        487,
+        584,
+        687,
+        782
+      ],
+      "tent_uniform_scale": [
+        1.9636996519144705,
+        1.9641943734015346
+      ],
+      "maximum_tent_scale_anisotropy_percent": 0.025186992375270112
+    }
+  },
+  "tent_stays_in_uniform_scale_region": true,
+  "new_cart_art_on_original_sprite_canvas": true,
+  "mower_alias": "GreatwallMovers",
+  "mower_animation_29frames_and_upward_adjustment_preserved": true,
+  "level1_stage": "GreatwallStage",
+  "level2_stage": "GreatwallNightsStage",
+  "both_levels_use_GreatwallMovers": true,
+  "level_packages_manifest_struct_byte_identical_to28p5": true,
+  "internal_islands": 20,
+  "level_events": 2,
+  "unchanged_native_library": "28.5 paired ARM64 library (28.4 grass fix)",
+  "changed_packets_from28p5": [
+    "UI_Universe_384.rsgp",
+    "DelayLoad_Background_GreatWall_Night_1536.rsgp",
+    "UI_Universe_768.rsgp",
+    "DelayLoad_Background_GreatWall_Night_384.rsgp",
+    "DelayLoad_Background_GreatWall_Day_1536.rsgp",
+    "GreatwallMoverGroup_1536.rsgp",
+    "GreatwallMoverGroup_Common.rsgp",
+    "GreatwallMoverGroup_768.rsgp",
+    "DelayLoad_Background_GreatWall_Day_384.rsgp",
+    "GreatwallMoverGroup_384.rsgp",
+    "DelayLoad_Background_GreatWall_Day_768.rsgp",
+    "DelayLoad_Background_GreatWall_Night_768.rsgp",
+    "UI_Universe_1536.rsgp"
+  ],
+  "original_worlds_unchanged": true,
+  "android_runtime_tested": false
+}
