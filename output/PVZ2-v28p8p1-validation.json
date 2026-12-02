@@ -1,0 +1,181 @@
+{
+  "version": "28.8.1",
+  "base": "28.8",
+  "changed_overlay_files": [
+    "Packet/Packages.rsgp",
+    "Packet/__MANIFESTGROUP__.rsgp"
+  ],
+  "card_atlas_registration_order_repaired": [
+    "UI_SeedPackets_1536",
+    "UI_SeedPackets_384",
+    "UI_SeedPackets_768"
+  ],
+  "all_manifest_parent_atlases_precede_children": true,
+  "image_metadata_and_pixels_unchanged": true,
+  "changed_rton_files": [
+    "PACKAGES\\PROJECTILETYPES.RTON"
+  ],
+  "changed_alias": "FreezingPeaDefault",
+  "before": {
+    "objclass": "ProjectilePropertySheet",
+    "aliases": [
+      "FreezingPeaDefault"
+    ],
+    "objdata": {
+      "BaseDamage": 20,
+      "CollisionFlags": [
+        "griditems",
+        "ground_zombies",
+        "off_ground_zombies"
+      ],
+      "DamageFlags": [
+        "shooter"
+      ],
+      "Conditions": [
+        {
+          "Condition": "freeze",
+          "Duration": {
+            "Min": 10.0,
+            "Max": 10.0
+          }
+        }
+      ],
+      "InitialVelocity": [
+        {
+          "Min": 333.0,
+          "Max": 333.0
+        },
+        {
+          "Min": 0.0,
+          "Max": 0.0
+        },
+        {
+          "Min": 0.0,
+          "Max": 0.0
+        }
+      ],
+      "InitialScale": {
+        "Min": 0.95,
+        "Max": 1.05
+      },
+      "AttachedPAM": "POPANIM_EFFECTS_T_SNOW_PEA",
+      "AttachedPAMOffset": {
+        "x": -112.5,
+        "y": -111.5
+      },
+      "AttachedPAMAnimationToPlay": [
+        "animation4"
+      ],
+      "CollisionRect": {
+        "mX": -15.0,
+        "mY": -15.0,
+        "mWidth": 30.0,
+        "mHeight": 30.0
+      },
+      "ImpactSoundEvent": "Play_SnowPea_Impact",
+      "ImpactSoundThrottleTimer": 0.075,
+      "ImpactPAM": "POPANIM_EFFECTS_T_SPLAT_SNOW_PEA",
+      "ImpactPAMAnimationToPlay": [
+        "animation",
+        "animation2",
+        "animation3"
+      ],
+      "ImpactOffset": [
+        {
+          "Min": 0.0,
+          "Max": 0.0
+        },
+        {
+          "Min": 0.0,
+          "Max": 0.0
+        }
+      ]
+    }
+  },
+  "after": {
+    "objclass": "SnowPeaFreezingProjectileProps",
+    "aliases": [
+      "FreezingPeaDefault"
+    ],
+    "objdata": {
+      "ClassName": "Projectile",
+      "BaseDamage": 20,
+      "LinearAOE": 1,
+      "CollisionFlags": [
+        "griditems",
+        "ground_zombies",
+        "off_ground_zombies"
+      ],
+      "DamageFlags": [
+        "shooter"
+      ],
+      "Conditions": [
+        {
+          "Condition": "freeze",
+          "Duration": {
+            "Min": 10.0,
+            "Max": 10.0
+          }
+        }
+      ],
+      "InitialVelocity": [
+        {
+          "Min": 333.0,
+          "Max": 333.0
+        },
+        {
+          "Min": 0.0,
+          "Max": 0.0
+        },
+        {
+          "Min": 0.0,
+          "Max": 0.0
+        }
+      ],
+      "InitialScale": {
+        "Min": 0.95,
+        "Max": 1.05
+      },
+      "AttachedPAM": "POPANIM_EFFECTS_T_SNOW_PEA",
+      "AttachedPAMOffset": {
+        "x": -112.5,
+        "y": -111.5
+      },
+      "AttachedPAMAnimationToPlay": [
+        "animation4"
+      ],
+      "CollisionRect": {
+        "mX": -15.0,
+        "mY": -15.0,
+        "mWidth": 30.0,
+        "mHeight": 30.0
+      },
+      "ImpactSoundEvent": "Play_SnowPea_Impact",
+      "ImpactSoundThrottleTimer": 0.075,
+      "ImpactPAM": "POPANIM_EFFECTS_T_SPLAT_SNOW_PEA",
+      "ImpactPAMAnimationToPlay": [
+        "animation",
+        "animation2",
+        "animation3"
+      ],
+      "ImpactOffset": [
+        {
+          "Min": 0.0,
+          "Max": 0.0
+        },
+        {
+          "Min": 0.0,
+          "Max": 0.0
+        }
+      ]
+    }
+  },
+  "specialized_property_type_restored": true,
+  "all_original_fields_preserved_except_explicit_runtime_projectile_class": true,
+  "runtime_factory_Projectile_already_used_by_existing_GoldFirePeaDefault": true,
+  "all_other_package_entries_and_objects_preserved": true,
+  "mower_cards_maps_islands_costs_cooldowns_sweetpea_hat_fix_byte_unchanged": true,
+  "codec_and_packet_table_checks_passed": true,
+  "root_cause_confirmed_by_crash_log": false,
+  "android_runtime_tested": false
+}
