@@ -1,0 +1,43 @@
+{
+  "version": "28.8.4",
+  "base": "28.8.2 or28.8.3",
+  "checks": [
+    {
+      "res": 1536,
+      "four_worlds_corner_decorations_flat_center": true,
+      "modern_READY_base_updated_same_art": true,
+      "only_five_background_rectangles_changed": true,
+      "all_other_pixels_identical": true,
+      "transparent_price_tabs_retained": true,
+      "mega_black_premium_card_identical": true,
+      "premium_boost_all_other_portraits_identical": true
+    },
+    {
+      "res": 768,
+      "four_worlds_corner_decorations_flat_center": true,
+      "modern_READY_base_updated_same_art": true,
+      "only_five_background_rectangles_changed": true,
+      "all_other_pixels_identical": true,
+      "transparent_price_tabs_retained": true,
+      "mega_black_premium_card_identical": true,
+      "premium_boost_all_other_portraits_identical": true
+    },
+    {
+      "res": 384,
+      "four_worlds_corner_decorations_flat_center": true,
+      "modern_READY_base_updated_same_art": true,
+      "only_five_background_rectangles_changed": true,
+      "all_other_pixels_identical": true,
+      "transparent_price_tabs_retained": true,
+      "mega_black_premium_card_identical": true,
+      "premium_boost_all_other_portraits_identical": true
+    }
+  ],
+  "only_changed_files": [
+    "Packet/UI_SeedPackets_384.rsgp",
+    "Packet/UI_SeedPackets_768.rsgp",
+    "Packet/UI_SeedPackets_1536.rsgp"
+  ],
+  "manifest_and_StructInfo_and_all_gameplay_configs_byte_identical": true,
+  "android_runtime_tested": false
+}
