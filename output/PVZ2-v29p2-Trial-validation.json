@@ -1,0 +1,53 @@
+{
+  "version": "29.2-trial",
+  "cooldown_seconds": 15,
+  "native": {
+    "passed": true,
+    "cases": [
+      "private_object_tail_only",
+      "all_13_nonplaying_states_no_skill",
+      "stale_summon_event_before_game_rejected",
+      "15_second_simulation_timer",
+      "eating_defer_no_accumulation",
+      "cast_immediately_after_eating",
+      "reset_when_cast_begins",
+      "5_dinosaurs_times5_rows",
+      "duplicate_impact_guard",
+      "animation_end_resume",
+      "dead_state_no_summon",
+      "foreign_events_chain_base",
+      "ordinary_class_state_registration",
+      "stack_and_callee_saved_registers"
+    ],
+    "engine_helpers_stubbed": true,
+    "native_y_to_row_conversion_executed": true,
+    "android_runtime_tested": false
+  },
+  "animation": {
+    "ordinary_stock_frames_unchanged": 730,
+    "private_summon_frames": 67,
+    "impact_frame": 756,
+    "veteran_pam_byte_unchanged": true,
+    "new_label": "summon",
+    "command": "bully_summon",
+    "hands_use_original_ordinary_images_10_and_25": true,
+    "original_rig_symbols_reused_no_duplicates": true,
+    "original_sparse_animation_deltas_preserved": true,
+    "new_damage_commands": false,
+    "one_original_head_instance_each_summon_frame": true,
+    "no_effect_objects_left_at_summon_end": true,
+    "stock_idle_walk_eat_die_frames_unchanged": true
+  },
+  "manifest": {
+    "test_level_packet_present": true,
+    "test_level_structinfo_registered": true,
+    "test_level_manifest_registered": true,
+    "new_slot": 41610,
+    "other_manifest_resources_unchanged": true
+  },
+  "patcher_inputs": [
+    "28.4 used through28.8.8",
+    "29 and29.1"
+  ],
+  "android_runtime_tested": false
+}
