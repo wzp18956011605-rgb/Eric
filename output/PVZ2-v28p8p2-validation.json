@@ -1,0 +1,250 @@
+{
+  "version": "28.8.2",
+  "base": "28.8.1",
+  "scope": "world seed packet backgrounds only",
+  "checks": [
+    {
+      "res": 1536,
+      "native_parent": "ATLASIMAGE_ATLAS_UI_SEEDPACKETS_1536_00",
+      "original_world_metadata_exactly_restored": true,
+      "modified_only_eleven_background_rectangles": {
+        "IMAGE_UI_PACKETS_EGYPT": [
+          721,
+          159,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_PIRATE": [
+          481,
+          312,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_COWBOY": [
+          1,
+          159,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_FUTURE": [
+          1201,
+          159,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_DARK": [
+          241,
+          159,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_ICEAGE": [
+          1681,
+          307,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_LOSTCITY": [
+          1,
+          312,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_EIGHTIES": [
+          961,
+          159,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_DINO": [
+          481,
+          159,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_BEACH": [
+          1687,
+          1,
+          238,
+          151
+        ],
+        "IMAGE_UI_PACKETS_MODERNDAY": [
+          241,
+          312,
+          238,
+          151
+        ]
+      },
+      "every_other_atlas_pixel_identical": true,
+      "protected_nonworld_images": 230,
+      "separate_custom_atlas_removed": "ATLASIMAGE_WORLD_SEEDCARDS_287_1536",
+      "all_other_ptx_blobs_identical": true
+    },
+    {
+      "res": 768,
+      "native_parent": "ATLASIMAGE_ATLAS_UI_SEEDPACKETS_768_00",
+      "original_world_metadata_exactly_restored": true,
+      "modified_only_eleven_background_rectangles": {
+        "IMAGE_UI_PACKETS_EGYPT": [
+          364,
+          81,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_PIRATE": [
+          243,
+          159,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_COWBOY": [
+          1,
+          81,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_FUTURE": [
+          606,
+          81,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_DARK": [
+          122,
+          81,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_ICEAGE": [
+          848,
+          157,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_LOSTCITY": [
+          1,
+          159,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_EIGHTIES": [
+          485,
+          81,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_DINO": [
+          243,
+          81,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_BEACH": [
+          854,
+          1,
+          119,
+          76
+        ],
+        "IMAGE_UI_PACKETS_MODERNDAY": [
+          122,
+          159,
+          119,
+          76
+        ]
+      },
+      "every_other_atlas_pixel_identical": true,
+      "protected_nonworld_images": 230,
+      "separate_custom_atlas_removed": "ATLASIMAGE_WORLD_SEEDCARDS_287_768",
+      "all_other_ptx_blobs_identical": true
+    },
+    {
+      "res": 384,
+      "native_parent": "ATLASIMAGE_ATLAS_UI_SEEDPACKETS_384_00",
+      "original_world_metadata_exactly_restored": true,
+      "modified_only_eleven_background_rectangles": {
+        "IMAGE_UI_PACKETS_EGYPT": [
+          187,
+          42,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_PIRATE": [
+          187,
+          82,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_COWBOY": [
+          1,
+          42,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_FUTURE": [
+          373,
+          81,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_DARK": [
+          63,
+          42,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_ICEAGE": [
+          1,
+          82,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_LOSTCITY": [
+          63,
+          82,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_EIGHTIES": [
+          249,
+          42,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_DINO": [
+          125,
+          42,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_BEACH": [
+          435,
+          1,
+          60,
+          38
+        ],
+        "IMAGE_UI_PACKETS_MODERNDAY": [
+          125,
+          82,
+          60,
+          38
+        ]
+      },
+      "every_other_atlas_pixel_identical": true,
+      "protected_nonworld_images": 229,
+      "separate_custom_atlas_removed": "ATLASIMAGE_WORLD_SEEDCARDS_287_384",
+      "all_other_ptx_blobs_identical": true
+    }
+  ],
+  "changed_files": [
+    "StructInfo.json",
+    "Packet/UI_SeedPackets_384.rsgp",
+    "Packet/UI_SeedPackets_768.rsgp",
+    "Packet/__MANIFESTGROUP__.rsgp",
+    "Packet/UI_SeedPackets_1536.rsgp"
+  ],
+  "all_UI_resource_descriptors_equal28p6_native_layout": true,
+  "all_other_overlay_files_byte_identical_to28p8p1": true,
+  "packages_and_native_library_unchanged": true,
+  "mower_maps_islands_costs_cooldowns_hat_fix_and_freeze_logic_unchanged": true,
+  "android_runtime_tested": false
+}
