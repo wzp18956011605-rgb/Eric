@@ -1,0 +1,98 @@
+{
+  "version": "28.8.3",
+  "base": "28.8.2",
+  "checks": [
+    {
+      "res": 1536,
+      "strengthened_worlds": [
+        "EGYPT",
+        "PIRATE",
+        "COWBOY",
+        "MODERNDAY"
+      ],
+      "modern_base_READY_also_updated": true,
+      "ordinary_and_selected_price_tab_rgba_alpha_zero": true,
+      "price_tab_dimensions_offsets_slots_preserved": true,
+      "mega_visual_only_original_premium_frame_and_gold_tab": true,
+      "mega_free_rectangle": [
+        1666,
+        2560,
+        238,
+        156
+      ],
+      "ordinary_tab_transparent_rectangle": [
+        1264,
+        312,
+        83,
+        74
+      ],
+      "all_other_atlas_pixels_identical": true,
+      "premium_boost_selected_assets_identical": true,
+      "no_new_atlas_or_resource_ids": true
+    },
+    {
+      "res": 768,
+      "strengthened_worlds": [
+        "EGYPT",
+        "PIRATE",
+        "COWBOY",
+        "MODERNDAY"
+      ],
+      "modern_base_READY_also_updated": true,
+      "ordinary_and_selected_price_tab_rgba_alpha_zero": true,
+      "price_tab_dimensions_offsets_slots_preserved": true,
+      "mega_visual_only_original_premium_frame_and_gold_tab": true,
+      "mega_free_rectangle": [
+        366,
+        1297,
+        119,
+        78
+      ],
+      "ordinary_tab_transparent_rectangle": [
+        639,
+        159,
+        42,
+        37
+      ],
+      "all_other_atlas_pixels_identical": true,
+      "premium_boost_selected_assets_identical": true,
+      "no_new_atlas_or_resource_ids": true
+    },
+    {
+      "res": 384,
+      "strengthened_worlds": [
+        "EGYPT",
+        "PIRATE",
+        "COWBOY",
+        "MODERNDAY"
+      ],
+      "modern_base_READY_also_updated": true,
+      "ordinary_and_selected_price_tab_rgba_alpha_zero": true,
+      "price_tab_dimensions_offsets_slots_preserved": true,
+      "mega_visual_only_original_premium_frame_and_gold_tab": true,
+      "mega_free_rectangle": [
+        368,
+        706,
+        60,
+        39
+      ],
+      "ordinary_tab_transparent_rectangle": [
+        452,
+        121,
+        21,
+        19
+      ],
+      "all_other_atlas_pixels_identical": true,
+      "premium_boost_selected_assets_identical": true,
+      "no_new_atlas_or_resource_ids": true
+    }
+  ],
+  "changed_files": [
+    "Packet/UI_SeedPackets_384.rsgp",
+    "Packet/UI_SeedPackets_768.rsgp",
+    "Packet/__MANIFESTGROUP__.rsgp",
+    "Packet/UI_SeedPackets_1536.rsgp"
+  ],
+  "Packages_StructInfo_mower_maps_islands_stats_prices_unlocks_native_library_identical": true,
+  "android_runtime_tested": false
+}
