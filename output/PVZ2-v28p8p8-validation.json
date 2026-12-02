@@ -1,0 +1,236 @@
+{
+  "version": "28.8.8",
+  "base": "28.8.7",
+  "changes": {
+    "pumpkin:Hitpoints": {
+      "base_before": 6000,
+      "levels_before": [
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "after": 4000
+    },
+    "primalpeashooter:PacketCooldown": {
+      "base_before": 5.0,
+      "levels_before": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "after": 10
+    },
+    "banana:Cost": {
+      "base_before": 1250,
+      "levels_before": [
+        1250,
+        1250,
+        1250,
+        1250,
+        1250,
+        1250,
+        1250,
+        1250,
+        1250,
+        1250
+      ],
+      "after": 1000
+    },
+    "peanut:Cost": {
+      "base_before": 150,
+      "levels_before": [
+        150,
+        150,
+        150,
+        125,
+        125,
+        125,
+        100,
+        100,
+        100,
+        75
+      ],
+      "after": 175
+    },
+    "primalwallnut:Cost": {
+      "base_before": 100,
+      "levels_before": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "after": 75
+    }
+  },
+  "peanut_normal": {
+    "private_image": "IMAGE_PEANUT_NATURAL_PEA",
+    "single_target_stun": 0.1,
+    "native_pea_timing_and_geometry_preserved": true
+  },
+  "peanut_gold_fire": {
+    "level1_direct": 40,
+    "splash_damage": 10,
+    "splash_radius_squared": 0.25,
+    "same_lane_radius_world_units": 32,
+    "direct_and_splash_condition": "stun",
+    "duration_seconds": 0.1,
+    "terminal_conversion": true,
+    "normal_and_plantfood_torch_same": true,
+    "gold_rgb_leaf_multiplier": [
+      1,
+      0.82,
+      0.06
+    ],
+    "higher_level_direct_damage_inherits_existing_native_ratio": true
+  },
+  "cold_snapdragon_change_cancelled_unchanged": true,
+  "all_other_peas_projectiles_torch_mappings_and_fire_PAMs_byte_unchanged": true,
+  "all_cards_maps_movers_islands_unchanged": true,
+  "pixel_checks": [
+    {
+      "res": 1536,
+      "parent": "ATLASIMAGE_CUSTOM_FIRE_GRAY_1536",
+      "new_sprite_rect": [
+        837,
+        1,
+        55,
+        55
+      ],
+      "shared_existing_pixels_unchanged": true
+    },
+    {
+      "res": 768,
+      "parent": "ATLASIMAGE_CUSTOM_FIRE_GRAY_768",
+      "new_sprite_rect": [
+        419,
+        1,
+        28,
+        28
+      ],
+      "shared_existing_pixels_unchanged": true
+    },
+    {
+      "res": 384,
+      "parent": "ATLASIMAGE_CUSTOM_FIRE_GRAY_384",
+      "new_sprite_rect": [
+        210,
+        1,
+        14,
+        14
+      ],
+      "shared_existing_pixels_unchanged": true
+    }
+  ],
+  "new_slots": {
+    "IMAGE_PEANUT_NATURAL_PEA": 41606,
+    "POPANIM_PEANUT_NATURAL_PEA": 41607,
+    "POPANIM_PEANUT_GOLD_PROJECTILE": 41608,
+    "POPANIM_PEANUT_GOLD_IMPACT": 41609
+  },
+  "changed_files": [
+    "StructInfo.json",
+    "Packet/CustomFirePeaEffects_384.rsgp",
+    "Packet/CustomFirePeaEffects_768.rsgp",
+    "Packet/CustomFirePeaEffects_Common.rsgp",
+    "Packet/__MANIFESTGROUP__.rsgp",
+    "Packet/Packages.rsgp",
+    "Packet/CustomFirePeaEffects_1536.rsgp"
+  ],
+  "native_library_unchanged": true,
+  "android_runtime_tested": false,
+  "native_checks": {
+    "current28p4_library_conversion_and_v26_hook_executed": true,
+    "native_level1_result": [
+      40,
+      10
+    ],
+    "higher_levels_follow_existing_native_direct_ratio": [
+      {
+        "input_live_damage": 20,
+        "gold_live_direct": 40.0,
+        "gold_live_splash": 10.0
+      },
+      {
+        "input_live_damage": 25,
+        "gold_live_direct": 50.0,
+        "gold_live_splash": 10.0
+      },
+      {
+        "input_live_damage": 30,
+        "gold_live_direct": 60.0,
+        "gold_live_splash": 10.0
+      },
+      {
+        "input_live_damage": 110,
+        "gold_live_direct": 220.0,
+        "gold_live_splash": 10.0
+      }
+    ],
+    "existing_red_blue_gray_and_threepeater_terminal_signature_regression_passed": true,
+    "original_base_Projectile_damage_builder_condition_forwarding_executed": true,
+    "condition_forward_calls": [
+      {
+        "projectile_conditions_pointer": 83890432,
+        "damage_packet": 83910656
+      },
+      {
+        "projectile_conditions_pointer": 83890432,
+        "damage_packet": 83910656
+      }
+    ],
+    "engine_resource_owner_vector_copy_methods_stubbed": true,
+    "splash_uses_same_native_damage_builder_with_damage_replaced_by_splash": true,
+    "android_runtime_tested": false
+  },
+  "cumulative_changed_files": [
+    "StructInfo.json",
+    "Packet/CustomFirePeaEffects_384.rsgp",
+    "Packet/UI_SeedPackets_384.rsgp",
+    "Packet/UI_SeedPackets_768.rsgp",
+    "Packet/CustomFirePeaEffects_768.rsgp",
+    "Packet/CustomFirePeaEffects_Common.rsgp",
+    "Packet/__MANIFESTGROUP__.rsgp",
+    "Packet/Packages.rsgp",
+    "Packet/CustomFirePeaEffects_1536.rsgp",
+    "Packet/UI_SeedPackets_1536.rsgp"
+  ],
+  "overlay_reconstruction_verified_bases": [
+    "28.8.2",
+    "28.8.3",
+    "28.8.4",
+    "28.8.5",
+    "28.8.6",
+    "28.8.7"
+  ]
+}
