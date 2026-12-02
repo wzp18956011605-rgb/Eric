@@ -1,0 +1,87 @@
+{
+  "version": "28.7",
+  "base": "28.6",
+  "world_card_frames": [
+    "EGYPT",
+    "PIRATE",
+    "COWBOY",
+    "FUTURE",
+    "DARK",
+    "ICEAGE",
+    "LOSTCITY",
+    "EIGHTIES",
+    "DINO",
+    "BEACH",
+    "MODERNDAY"
+  ],
+  "world_cards": [
+    {
+      "res": 1536,
+      "new_atlas": [
+        1024,
+        512
+      ],
+      "replaced_world_frames": 11,
+      "all_original_atlas_files_identical": true,
+      "all_nonworld_resource_descriptors_identical": true
+    },
+    {
+      "res": 768,
+      "new_atlas": [
+        512,
+        256
+      ],
+      "replaced_world_frames": 11,
+      "all_original_atlas_files_identical": true,
+      "all_nonworld_resource_descriptors_identical": true
+    },
+    {
+      "res": 384,
+      "new_atlas": [
+        256,
+        128
+      ],
+      "replaced_world_frames": 11,
+      "all_original_atlas_files_identical": true,
+      "all_nonworld_resource_descriptors_identical": true
+    }
+  ],
+  "protected_premium_boost_mega_resources_and_original_atlas_blobs_unchanged": true,
+  "plant_data_homeworld_flags_order_prices_stats_and_leveldata_unchanged": true,
+  "maps_islands_and_background_packets_byte_identical_to28p6": true,
+  "native_library_unchanged": true,
+  "mower_alias": "GreatwallMovers",
+  "mower_template": "original OBB WestMowerGroup",
+  "mower_original_native_animation_structure_preserved_except_image_resource_names": true,
+  "mower_main_frames": 29,
+  "mower_sprites": 16,
+  "mower_source_sha256": "aa605a533492bbe593e7efa4126071493e639a86a1749f4b57f7ba0fa03e8304",
+  "new_part_art_sha256": "293f8a5cc8479d39acaa3eaad8fe017263157c1433f52399643974cb8eaeb3ee",
+  "modified_body_parts": [
+    4,
+    7,
+    8
+  ],
+  "native_part_alpha_masks_preserved": true,
+  "no_legacy_whole_wagon_image_or_artificial40unit_shift": true,
+  "changed_packets_from28p6": [
+    "UI_SeedPackets_384.rsgp",
+    "UI_SeedPackets_768.rsgp",
+    "__MANIFESTGROUP__.rsgp",
+    "GreatwallMoverGroup_1536.rsgp",
+    "GreatwallMoverGroup_Common.rsgp",
+    "GreatwallMoverGroup_768.rsgp",
+    "GreatwallMoverGroup_384.rsgp",
+    "UI_SeedPackets_1536.rsgp"
+  ],
+  "new_resource_slots": 17,
+  "android_runtime_tested": false,
+  "rendered_mower_29_frame_alpha_silhouettes_identical_to_original_west": true,
+  "mower_idle_bounds_1536": [
+    133,
+    165,
+    319,
+    325
+  ],
+  "native_frame_origin_and_ground_contact_preserved": true
+}
