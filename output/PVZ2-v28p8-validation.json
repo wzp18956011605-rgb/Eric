@@ -1,0 +1,255 @@
+{
+  "version": "28.8",
+  "data": {
+    "version": "28.8",
+    "base": "28.7",
+    "shadowpea": {
+      "cost": 200,
+      "packet_cooldown": 15,
+      "all_levels": true
+    },
+    "sweetpea": {
+      "cost": 250,
+      "packet_cooldown": 15,
+      "all_levels": true,
+      "removed_only_costume_bitmap": 5,
+      "costume_appends_removed": 168,
+      "bow_preserved": true,
+      "all_168_frames_and_attack_events_preserved": true
+    },
+    "snowpea": {
+      "ordinary_slowing_projectile_byte_equivalent_configuration": true,
+      "original_damage_probabilities_and_durations_preserved": true,
+      "freezing_projectile_uses_single_target_base_projectile": true,
+      "freeze_config_before": {
+        "objclass": "SnowPeaFreezingProjectileProps",
+        "aliases": [
+          "FreezingPeaDefault"
+        ],
+        "objdata": {
+          "ClassName": "SnowPeaFreezingProjectile",
+          "BaseDamage": 20,
+          "LinearAOE": 1,
+          "CollisionFlags": [
+            "griditems",
+            "ground_zombies",
+            "off_ground_zombies"
+          ],
+          "DamageFlags": [
+            "shooter"
+          ],
+          "Conditions": [
+            {
+              "Condition": "freeze",
+              "Duration": {
+                "Min": 10.0,
+                "Max": 10.0
+              }
+            }
+          ],
+          "InitialVelocity": [
+            {
+              "Min": 333.0,
+              "Max": 333.0
+            },
+            {
+              "Min": 0.0,
+              "Max": 0.0
+            },
+            {
+              "Min": 0.0,
+              "Max": 0.0
+            }
+          ],
+          "InitialScale": {
+            "Min": 0.95,
+            "Max": 1.05
+          },
+          "AttachedPAM": "POPANIM_EFFECTS_T_SNOW_PEA",
+          "AttachedPAMOffset": {
+            "x": -112.5,
+            "y": -111.5
+          },
+          "AttachedPAMAnimationToPlay": [
+            "animation4"
+          ],
+          "CollisionRect": {
+            "mX": -15.0,
+            "mY": -15.0,
+            "mWidth": 30.0,
+            "mHeight": 30.0
+          },
+          "ImpactSoundEvent": "Play_SnowPea_Impact",
+          "ImpactSoundThrottleTimer": 0.075,
+          "ImpactPAM": "POPANIM_EFFECTS_T_SPLAT_SNOW_PEA",
+          "ImpactPAMAnimationToPlay": [
+            "animation",
+            "animation2",
+            "animation3"
+          ],
+          "ImpactOffset": [
+            {
+              "Min": 0.0,
+              "Max": 0.0
+            },
+            {
+              "Min": 0.0,
+              "Max": 0.0
+            }
+          ]
+        }
+      },
+      "freeze_config_after": {
+        "objclass": "ProjectilePropertySheet",
+        "aliases": [
+          "FreezingPeaDefault"
+        ],
+        "objdata": {
+          "BaseDamage": 20,
+          "CollisionFlags": [
+            "griditems",
+            "ground_zombies",
+            "off_ground_zombies"
+          ],
+          "DamageFlags": [
+            "shooter"
+          ],
+          "Conditions": [
+            {
+              "Condition": "freeze",
+              "Duration": {
+                "Min": 10.0,
+                "Max": 10.0
+              }
+            }
+          ],
+          "InitialVelocity": [
+            {
+              "Min": 333.0,
+              "Max": 333.0
+            },
+            {
+              "Min": 0.0,
+              "Max": 0.0
+            },
+            {
+              "Min": 0.0,
+              "Max": 0.0
+            }
+          ],
+          "InitialScale": {
+            "Min": 0.95,
+            "Max": 1.05
+          },
+          "AttachedPAM": "POPANIM_EFFECTS_T_SNOW_PEA",
+          "AttachedPAMOffset": {
+            "x": -112.5,
+            "y": -111.5
+          },
+          "AttachedPAMAnimationToPlay": [
+            "animation4"
+          ],
+          "CollisionRect": {
+            "mX": -15.0,
+            "mY": -15.0,
+            "mWidth": 30.0,
+            "mHeight": 30.0
+          },
+          "ImpactSoundEvent": "Play_SnowPea_Impact",
+          "ImpactSoundThrottleTimer": 0.075,
+          "ImpactPAM": "POPANIM_EFFECTS_T_SPLAT_SNOW_PEA",
+          "ImpactPAMAnimationToPlay": [
+            "animation",
+            "animation2",
+            "animation3"
+          ],
+          "ImpactOffset": [
+            {
+              "Min": 0.0,
+              "Max": 0.0
+            },
+            {
+              "Min": 0.0,
+              "Max": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "android_runtime_tested": false
+  },
+  "mower": {
+    "new_art_independent_of_west_silhouette": true,
+    "part_count": 3,
+    "main_frames": 41,
+    "rate": 30,
+    "clips": {
+      "idle": [
+        0,
+        9
+      ],
+      "transition": [
+        9,
+        17
+      ],
+      "attack": [
+        17,
+        41
+      ]
+    },
+    "separate_rotating_wheels": true,
+    "native_idle_ground_baseline_1536": 328.96,
+    "original_mower_groups_unchanged": true,
+    "manifest_changes_only_greatwall_mover_images": true,
+    "slot_count_unchanged": true,
+    "world_cards_maps_islands_unchanged": true,
+    "source_sprite_sheet": "exec-21e38556",
+    "artwork_assembly_only": true
+  },
+  "render": {
+    "group": "GreatwallMoverGroup",
+    "pam_path": "IMAGES\\768\\CUSTOM\\MOWERS\\GREATWALL\\GREATWALL_MOVERS.PAM",
+    "rate": 30,
+    "main_frames": 41,
+    "images": 3,
+    "sprites": [],
+    "clips": {
+      "idle": [
+        0,
+        9
+      ],
+      "transition": [
+        9,
+        17
+      ],
+      "attack": [
+        17,
+        41
+      ]
+    },
+    "idle_bounds_1536": [
+      102,
+      174,
+      333,
+      329
+    ],
+    "original_pam_sha256": "d6132ee2dee6695fc44621e15d95c83e7ed32dca4d11e0b4dbe1e8a614c212f2"
+  },
+  "changed_from28p7": [
+    "StructInfo.json",
+    "Packet/__MANIFESTGROUP__.rsgp",
+    "Packet/Packages.rsgp",
+    "Packet/GreatwallMoverGroup_1536.rsgp",
+    "Packet/PlantSweetpea_Common.rsgp",
+    "Packet/GreatwallMoverGroup_Common.rsgp",
+    "Packet/GreatwallMoverGroup_768.rsgp",
+    "Packet/GreatwallMoverGroup_384.rsgp"
+  ],
+  "all_other_overlay_files_byte_identical": true,
+  "no_native_library_changes": true,
+  "stage_names_and_mower_alias_verified": true,
+  "all_resolution_resource_references_and_struct_indexes_verified": true,
+  "android_runtime_tested": false,
+  "package_file_count": 11,
+  "both_base_versions_overlay_reconstruction_crc_sha256_passed": true
+}
