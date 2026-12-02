@@ -1,0 +1,59 @@
+{
+  "status": "trial_not_android_verified",
+  "native": {
+    "passed": true,
+    "cases": [
+      "private_object_tail_only",
+      "5_second_simulation_timer",
+      "eating_defer_no_accumulation",
+      "cast_immediately_after_eating",
+      "reset_when_cast_begins",
+      "5_dinosaurs_times5_rows",
+      "duplicate_impact_guard",
+      "animation_end_resume",
+      "dead_state_no_summon",
+      "foreign_events_chain_base",
+      "ordinary_class_state_registration",
+      "stack_and_callee_saved_registers"
+    ],
+    "engine_helpers_stubbed": true,
+    "native_y_to_row_conversion_executed": true,
+    "android_runtime_tested": false
+  },
+  "data": {
+    "ordinary_bully": {
+      "HP": 1100,
+      "speed_before": 0.16,
+      "speed_after": 0.14,
+      "weak_knockback_enabled": true,
+      "veteran_unchanged": true
+    },
+    "level": {
+      "key": "dino_bully_test",
+      "after": "dino32",
+      "waves": 6,
+      "total_bullies": 16,
+      "only_spawned_zombie": "dino_bully",
+      "scripted_dinosaurs": false
+    },
+    "android_runtime_tested": false,
+    "native_skill_requires_matching_lib": true
+  },
+  "animation": {
+    "ordinary_stock_frames_unchanged": 730,
+    "private_summon_frames": 67,
+    "impact_frame": 756,
+    "veteran_pam_byte_unchanged": true,
+    "new_label": "summon",
+    "command": "bully_summon",
+    "stone_gloves_replaced_with_existing_empty_fists": true,
+    "new_damage_commands": false
+  },
+  "browser": {
+    "passed": true,
+    "javascript_equals_python": true,
+    "idempotent": true,
+    "wrong_sha_rejected": true
+  },
+  "python_patcher_sha_and_idempotence_verified": true
+}
