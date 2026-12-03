@@ -1,0 +1,152 @@
+{
+  "version": "29.3",
+  "base": "29.2",
+  "art": [
+    {
+      "resolution": 1536,
+      "replaced_backgrounds": [
+        "BEACH",
+        "ICEAGE",
+        "FUTURE",
+        "DARK",
+        "EIGHTIES",
+        "LOSTCITY",
+        "DINO",
+        "MODERNDAY",
+        "READY",
+        "READY_PREMIUM",
+        "SELECTED_PREMIUM"
+      ],
+      "all_other_atlas_pixels_identical": true,
+      "original_premium_gold_price_tab_unchanged": true,
+      "ordinary_transparent_price_tabs_unchanged": true,
+      "all_plant_portraits_mega_boost_and_greatwall_unchanged": true
+    },
+    {
+      "resolution": 768,
+      "replaced_backgrounds": [
+        "BEACH",
+        "ICEAGE",
+        "FUTURE",
+        "DARK",
+        "EIGHTIES",
+        "LOSTCITY",
+        "DINO",
+        "MODERNDAY",
+        "READY",
+        "READY_PREMIUM",
+        "SELECTED_PREMIUM"
+      ],
+      "all_other_atlas_pixels_identical": true,
+      "original_premium_gold_price_tab_unchanged": true,
+      "ordinary_transparent_price_tabs_unchanged": true,
+      "all_plant_portraits_mega_boost_and_greatwall_unchanged": true
+    },
+    {
+      "resolution": 384,
+      "replaced_backgrounds": [
+        "BEACH",
+        "ICEAGE",
+        "FUTURE",
+        "DARK",
+        "EIGHTIES",
+        "LOSTCITY",
+        "DINO",
+        "MODERNDAY",
+        "READY",
+        "READY_PREMIUM",
+        "SELECTED_PREMIUM"
+      ],
+      "all_other_atlas_pixels_identical": true,
+      "original_premium_gold_price_tab_unchanged": true,
+      "ordinary_transparent_price_tabs_unchanged": true,
+      "all_plant_portraits_mega_boost_and_greatwall_unchanged": true
+    }
+  ],
+  "cooldowns": {
+    "hypnoshroom:PacketCooldown": {
+      "base_before": 20.0,
+      "levels_before": [
+        20,
+        19,
+        18,
+        17,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12
+      ],
+      "after": 20
+    },
+    "chomper:PacketCooldown": {
+      "base_before": 7.5,
+      "levels_before": [
+        7.5,
+        7.5,
+        7.5,
+        7.5,
+        7.5,
+        7.5,
+        7.5,
+        7.5,
+        7.5,
+        7.5
+      ],
+      "after": 10
+    },
+    "threepeater:PacketCooldown": {
+      "base_before": 10.0,
+      "levels_before": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ],
+      "after": 15
+    }
+  },
+  "shadow_powered": {
+    "damage_all_levels": 20,
+    "old_interval": [
+      2,
+      2.5
+    ],
+    "new_interval": [
+      1.8,
+      2
+    ],
+    "interval_reduction_percent": 15.5556,
+    "attack_rate_increase_percent": 18.4211,
+    "normal_action_and_PF_actions_unchanged": true,
+    "all_projectiles_unchanged": true
+  },
+  "changed_files": [
+    "Packet/UI_SeedPackets_384.rsgp",
+    "Packet/UI_SeedPackets_768.rsgp",
+    "Packet/Packages.rsgp",
+    "Packet/UI_SeedPackets_1536.rsgp"
+  ],
+  "manifest_structinfo_native_library_and_other_gameplay_objects_unchanged": true,
+  "bully15s_preview_guard_rigfix_and_testlevel_registration_from29p2_preserved": true,
+  "android_runtime_tested": false,
+  "final_requested_values_verified": true,
+  "zip_crc_verified": true
+}
