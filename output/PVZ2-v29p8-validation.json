@@ -1,0 +1,231 @@
+{
+  "version": "29.8",
+  "status": "trial",
+  "data": {
+    "version": "29.8",
+    "passed": true,
+    "cost_overrides_fixed_base_and_all_levels": {
+      "dazeychain": {
+        "base_before": 175,
+        "levels_before": [
+          150,
+          150,
+          150,
+          150,
+          125,
+          125,
+          125,
+          125,
+          100,
+          100
+        ],
+        "after": 200
+      },
+      "phatbeet": {
+        "base_before": 175,
+        "levels_before": [
+          150,
+          150,
+          150,
+          150,
+          125,
+          125,
+          125,
+          125,
+          100,
+          100,
+          100,
+          100,
+          75,
+          75,
+          75
+        ],
+        "after": 175
+      }
+    },
+    "dazeychain_normal_slow_seconds": 0.4,
+    "dazeychain_special_puff_stuns_unchanged": true,
+    "default_random_native_pool": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "no_pterodactyl_in_pool": true,
+    "specialist_mapping": [
+      {
+        "number": 1,
+        "alias": "dino_mate_1",
+        "dinosaur": "raptor",
+        "native_enum": 0,
+        "marker": 1.0,
+        "title": "Raptor Dinomate",
+        "level_reference": "RTID(dino_mate_1@ZombieTypes)"
+      },
+      {
+        "number": 2,
+        "alias": "dino_mate_2",
+        "dinosaur": "stego",
+        "native_enum": 1,
+        "marker": 2.0,
+        "title": "Stego Dinomate",
+        "level_reference": "RTID(dino_mate_2@ZombieTypes)"
+      },
+      {
+        "number": 3,
+        "alias": "dino_mate_3",
+        "dinosaur": "tyranno",
+        "native_enum": 3,
+        "marker": 4.0,
+        "title": "Rex Dinomate",
+        "level_reference": "RTID(dino_mate_3@ZombieTypes)"
+      },
+      {
+        "number": 4,
+        "alias": "dino_mate_4",
+        "dinosaur": "ankylo",
+        "native_enum": 4,
+        "marker": 5.0,
+        "title": "Ankylo Dinomate",
+        "level_reference": "RTID(dino_mate_4@ZombieTypes)"
+      }
+    ],
+    "test_level_waves": 12,
+    "test_level_total_zombies": 36,
+    "test_level_counts": {
+      "dino_mate": 12,
+      "dino_mate_1": 6,
+      "dino_mate_2": 6,
+      "dino_mate_3": 6,
+      "dino_mate_4": 6
+    },
+    "test_level_specialists_fraction": "2/3",
+    "other_packages_levels_and_plant_stats_unchanged": true,
+    "android_runtime_tested": false
+  },
+  "native": {
+    "passed": true,
+    "cases": [
+      "private_object_tail_only",
+      "legacy_bully98_state_combinations_base_only",
+      "legacy_saved_skill_state_recovery",
+      "legacy_private_event_rejected",
+      "all_13_nonplaying_states_no_skill",
+      "stale_summon_event_before_game_rejected",
+      "no_offscreen_entry_cast",
+      "ninth_column_boundary_via_real_native_converter",
+      "subsequent_any_lawn_column",
+      "four_native_dinos_uniform_random",
+      "four_fixed_markers_all5rows_no_RNG",
+      "no_pterodactyl_even_if_forbidden_marker",
+      "inactive_spawn_does_not_cast",
+      "30_second_simulation_timer",
+      "consecutive_casts_at_exact30s",
+      "first_entry_cast_defers_during_eating",
+      "eating_defer_no_accumulation",
+      "cast_immediately_after_eating",
+      "reset_when_cast_begins",
+      "4_dinosaurs_times5_rows",
+      "duplicate_impact_guard",
+      "animation_end_resume",
+      "dead_state_no_summon",
+      "foreign_events_chain_base",
+      "ordinary_class_state_registration",
+      "stack_and_callee_saved_registers"
+    ],
+    "engine_helpers_stubbed": true,
+    "native_y_to_row_conversion_executed": true,
+    "native_x_to_column_conversion_executed": true,
+    "native_property_subtype_resolver_executed": true,
+    "android_runtime_tested": false
+  },
+  "resources": {
+    "passed": true,
+    "cost200_175_base_and_all_level_overrides_verified": true,
+    "normal_dazey_slow0_4_only": true,
+    "random_plus4_types_props_PAM_portraits_all3res_valid": true,
+    "all_other_body_animations_and_stock_zombies_preserved": true,
+    "no_duplicate_resource_ids": true,
+    "texture_table_and_StructInfo_indices_match": true,
+    "test_level12waves36with12random_and6each_specialist": true,
+    "all_localized_keys_unique": true,
+    "android_runtime_tested": false
+  },
+  "art": {
+    "passed": true,
+    "variants": 4,
+    "only_cloth_rgb_mask_changes": true,
+    "two_costume_parts_each": true,
+    "all_PAM_animation_and_geometry_exact": true,
+    "texture_checks": [
+      {
+        "res": 1536,
+        "stock_atlas_files_unchanged": true,
+        "original_alpha_and_noncloth_pixels_preserved": true,
+        "private_costume_pixels_changed_only": true
+      },
+      {
+        "res": 768,
+        "stock_atlas_files_unchanged": true,
+        "original_alpha_and_noncloth_pixels_preserved": true,
+        "private_costume_pixels_changed_only": true
+      },
+      {
+        "res": 384,
+        "stock_atlas_files_unchanged": true,
+        "original_alpha_and_noncloth_pixels_preserved": true,
+        "private_costume_pixels_changed_only": true
+      }
+    ],
+    "android_runtime_tested": false,
+    "final_user_choice": {
+      "random": "previous dark olive fourth colorway",
+      "ankylosaur": "new light sage yellow green",
+      "other_three": "unchanged"
+    },
+    "stock_atlas_files_unchanged": true,
+    "base_private_costume_pixels_intentionally_changed": true,
+    "transparent_artist_texels_do_not_replace_original_rgb": true,
+    "secondary_stripe_colors_transferred_including_original_dark_cloth_areas": true
+  },
+  "palette": {
+    "passed": true,
+    "measured_secondary_color_pixel_fraction_in_actual_waist_atlas": {
+      "0": 0.38361888842457165,
+      "1": 0.18658587547012118,
+      "2": 0.2659841203510238,
+      "3": 0.1272461345591308,
+      "4": 0.27287923109068113
+    },
+    "random_dark_green_black": true,
+    "raptor_blue_navy": true,
+    "stego_orange_dark_red": true,
+    "tyranno_green_purple": true,
+    "ankylo_light_green_dark_green": true,
+    "android_runtime_tested": false
+  },
+  "portraits": {
+    "passed": true,
+    "base_random_portrait_updated": true,
+    "four_specialist_portraits_added_three_resolutions": true,
+    "old_stock_portrait_atlases_byte_unchanged": true,
+    "android_runtime_tested": false
+  },
+  "input_native_versions": [
+    {
+      "label": "29.4配套库",
+      "sha256": "d593cb94939a0ca1fcfba4ab4b9e5791933b56f8d4d151fedddfde98a3a2b197"
+    },
+    {
+      "label": "29.6至29.6.5配套库",
+      "sha256": "45029675ef25b9b2c017fb59c966b03c647014acf717e9b7133699ae41452221"
+    },
+    {
+      "label": "29.7配套库",
+      "sha256": "054d6f05a6698fb6efc074ee299500e6e09960b9abaebecddbbb285a3c83b506"
+    }
+  ],
+  "output_native_sha256": "b67a3c639ce38858fc8c15cc653a1320cef5118cd391f1f7923ca7deffdfca0a",
+  "python_patches_all_inputs_verified": true,
+  "android_runtime_tested": false
+}
