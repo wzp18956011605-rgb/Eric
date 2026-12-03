@@ -1,0 +1,110 @@
+{
+  "version": "29.6",
+  "base": "29.4 direct; includes29.5 split",
+  "status": "trial",
+  "data": {
+    "passed": true,
+    "base29p4_other_package_files_byte_unchanged": true,
+    "all_plant_balances_and_visibility_preserved": true,
+    "canceled_player_creation_unchanged": true,
+    "original_bully_veteran_types_properties_restored": true,
+    "original_common_pam_files_byte_unchanged": true,
+    "original_texture_files_byte_unchanged": true,
+    "canonical_alias": "dino_mate",
+    "cosmetic_babies_and_fossil_only": true,
+    "native_named_rig_no_duplicates": true,
+    "single_summon_impact_command": true,
+    "all3res_new_assets_registered": true,
+    "android_runtime_tested": false
+  },
+  "native": {
+    "passed": true,
+    "cases": [
+      "private_object_tail_only",
+      "legacy_bully98_state_combinations_base_only",
+      "legacy_saved_skill_state_recovery",
+      "legacy_private_event_rejected",
+      "all_13_nonplaying_states_no_skill",
+      "stale_summon_event_before_game_rejected",
+      "30_second_simulation_timer",
+      "eating_defer_no_accumulation",
+      "cast_immediately_after_eating",
+      "reset_when_cast_begins",
+      "5_dinosaurs_times5_rows",
+      "duplicate_impact_guard",
+      "animation_end_resume",
+      "dead_state_no_summon",
+      "foreign_events_chain_base",
+      "ordinary_class_state_registration",
+      "stack_and_callee_saved_registers"
+    ],
+    "engine_helpers_stubbed": true,
+    "native_y_to_row_conversion_executed": true,
+    "native_property_subtype_resolver_executed": true,
+    "android_runtime_tested": false
+  },
+  "resources": {
+    "passed": true,
+    "independent_type_properties_and_animation_refs": true,
+    "new_pam_three_layer_registration": true,
+    "all_pam_images_valid_three_resolutions": true,
+    "portrait_alias_bounds_valid_three_resolutions": true,
+    "all_resource_and_audio_groups_registered": true,
+    "unique_localized_name_and_descriptions": true
+  },
+  "babies": {
+    "two_hatchlings": true,
+    "positions": [
+      "head",
+      "shoulder"
+    ],
+    "original_pterodactyl_palette_reference": true,
+    "new_connected_full_body_juvenile_poses": true,
+    "single_rendering_style": true,
+    "independent_glance_phases": [
+      150,
+      190
+    ],
+    "shoulder_follows_joint_and_remains_upright": true,
+    "loop_frames": 312,
+    "rate": 26,
+    "original_named_rig_preserved": true,
+    "main_timing_commands_unchanged": true,
+    "main_torso_append_wrapped": 6,
+    "cosmetic_only_no_commands": true,
+    "android_runtime_tested": false
+  },
+  "companions": {
+    "passed": true,
+    "main_body_timing_and_events_preserved": 797,
+    "shoulder_joint_frames_checked": 796,
+    "shoulder_stays_upright_during_arm_raise": true,
+    "head_child_attached_to_original_skull": true,
+    "two_connected_whole_juvenile_poses_no_neck_seam": true,
+    "head_and_shoulder_separate_glance_phases": true,
+    "cosmetic_children_no_gameplay_events": true,
+    "android_runtime_tested": false
+  },
+  "portrait": [
+    {
+      "res": 1536,
+      "original_textures_byte_unchanged": true,
+      "new_actual_appearance_portrait": true
+    },
+    {
+      "res": 768,
+      "original_textures_byte_unchanged": true,
+      "new_actual_appearance_portrait": true
+    },
+    {
+      "res": 384,
+      "original_textures_byte_unchanged": true,
+      "new_actual_appearance_portrait": true
+    }
+  ],
+  "browser_python_identical_verified": true,
+  "input_native_sha256": "d593cb94939a0ca1fcfba4ab4b9e5791933b56f8d4d151fedddfde98a3a2b197",
+  "output_native_sha256": "45029675ef25b9b2c017fb59c966b03c647014acf717e9b7133699ae41452221",
+  "patcher_python_verified": true,
+  "android_runtime_tested": false
+}
