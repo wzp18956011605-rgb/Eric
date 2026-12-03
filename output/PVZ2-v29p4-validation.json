@@ -1,0 +1,54 @@
+{
+  "version": "29.4",
+  "base": "29.3",
+  "mega": [
+    {
+      "resolution": 1536,
+      "only_mega_private_card_rectangle_changed": true,
+      "original_transparent_portrait_and_original_gold_tab_reused": true,
+      "resource_metadata_unchanged": true,
+      "all_world_premium_boost_other_portrait_pixels_unchanged": true
+    },
+    {
+      "resolution": 768,
+      "only_mega_private_card_rectangle_changed": true,
+      "original_transparent_portrait_and_original_gold_tab_reused": true,
+      "resource_metadata_unchanged": true,
+      "all_world_premium_boost_other_portrait_pixels_unchanged": true
+    },
+    {
+      "resolution": 384,
+      "only_mega_private_card_rectangle_changed": true,
+      "original_transparent_portrait_and_original_gold_tab_reused": true,
+      "resource_metadata_unchanged": true,
+      "all_world_premium_boost_other_portrait_pixels_unchanged": true
+    }
+  ],
+  "visibility": {
+    "ordered_hidden_count": 56,
+    "auto_appended_premium_hidden": [
+      "levitater",
+      "tombtangler",
+      "sweetpeaint",
+      "pinkfireint"
+    ],
+    "total_type_definitions_marked_hidden": 60,
+    "tail": [
+      "pumpkin",
+      "imitater",
+      "megagatling"
+    ],
+    "original_head_through_pumpkin_unchanged": true,
+    "removed_from_order_and_HideInPlantViewers_true": true,
+    "all_type_definitions_resources_stats_unlock_flags_retained": true,
+    "restoration_file": "visibility-restore-data.json"
+  },
+  "only_changed_package_entries": [
+    "PLANTTYPES",
+    "PROPERTYSHEETS"
+  ],
+  "all29p3_balance_values_and29p2_bully_level_data_byte_unchanged": true,
+  "manifest_structinfo_native_and_save_unchanged": true,
+  "android_runtime_tested": false,
+  "exact_visibility_and_order_restoration_verified": true
+}

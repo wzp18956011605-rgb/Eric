@@ -1,0 +1,13 @@
+29.4 机枪新内购卡槽 + 暂时隐藏末尾内购（基于29.3）
+
+从29.3更新，只改OBB，不换lib、APK或存档。
+备份并解包当前OBB，将Overlay/Packet里的4个文件合并覆盖到解包目录，重打包OBB；不要删除其他Packet，不要直接把ZIP改名成OBB。退出游戏后台后重启并重新打开选卡/图鉴。
+
+- 机枪megagatling此前使用独立合成卡图，未跟随通用内购底图变化。本版单独重做这块三档卡图：新墨蓝金边、小叶饰/星饰框，原版机枪头像、右下角原金标和500阳光价格保持。只改变显示图，不改变Premium、HomeWorld和解锁/战斗属性。
+- 南瓜头及之前的植物顺序与显示保持。南瓜头之后只留一个imitater模仿者和megagatling机枪，尾部顺序为pumpkin、imitater、megagatling。
+- 原顺序后面的56项先移出PlantTypeOrder，并设置原生HideInPlantViewers=true；另外把会自动追加、未在原顺序表中的4个内购别名levitater/tombtangler/sweetpeaint/pinkfireint也隐藏，避免尾部锁定卡和内部别名漏出。
+- 没有删除任何植物定义、资源、属性、购买/解锁标志或存档。只是隐藏界面入口；关卡/内部逻辑仍可引用这些植物。
+- “隐藏清单与恢复数据.json”保留完整原顺序及每株原显示字段，已验证可精确恢复到29.3的PlantTypes和PropertySheets内容。以后需要时可恢复全部或指定植物。
+- 29.3全部卡槽配色、其他内购框、Boost卡图和数值保留：魅惑菇20秒、大嘴10秒、三线15秒；暗豌暗影每发20，间隔1.8～2秒。29.2野人和测试关修正保留。
+
+检查：三档UI图集只有机枪独立卡图矩形变化，所有其他像素及元数据保持；Packages只有PlantTypes显示字段和PropertySheets植物顺序变化，PlantProperties/PlantLevels等其他条目逐字节保持；恢复备份核对通过，RTON回读及ZIP CRC/SHA256通过。预览是实际图集回读，不是安卓截图，尚未实机验证。
