@@ -1,0 +1,99 @@
+{
+  "version": "29.5",
+  "status": "trial",
+  "data": {
+    "version": "29.5 Dinomate split",
+    "base": "29.4",
+    "name": "Dinomate",
+    "chinese_name": "恐龙之友",
+    "alias": "dinomate",
+    "level_reference": "RTID(dinomate@ZombieTypes)",
+    "legacy_bully_type_and_properties_exact_pre29": true,
+    "legacy_bully_speed": 0.16,
+    "legacy_bully_weak_knockback_immunity": true,
+    "legacy_bully_original_PAM_byte_exact": true,
+    "veteran_type_properties_PAM_unchanged": true,
+    "dinomate": {
+      "HP": 1100,
+      "speed": 0.14,
+      "weak_knockback_allowed": true,
+      "cooldown_seconds": 15,
+      "native_property_subtype": "ZombieDinoBullyVeteranProps",
+      "damage_fields_zero": true,
+      "separate_type_and_property_alias": true,
+      "separate_PAM_resource": "POPANIM_ZOMBIE_DINOMATE",
+      "PAM_bytes_identical_to_previous29p2": true,
+      "appearance_and_animation_no_redesign": true
+    },
+    "test_level_only_dinomate": 16,
+    "all_other_level_entries_unchanged": true,
+    "almanac_order_after": "dino_bully",
+    "portrait_alias_original_art_pixels": true,
+    "new_slots": {
+      "popanim": 41611,
+      "portrait": 41612
+    },
+    "localized_resource_files": [
+      "PACKAGES\\LAWNSTRINGS-DE-DE.RTON",
+      "PACKAGES\\LAWNSTRINGS-EN-US.RTON",
+      "PACKAGES\\LAWNSTRINGS-ES-ES.RTON",
+      "PACKAGES\\LAWNSTRINGS-FR-FR.RTON",
+      "PACKAGES\\LAWNSTRINGS-IT-IT.RTON",
+      "PACKAGES\\LAWNSTRINGS-PT-BR.RTON"
+    ],
+    "changed_package_entries": [
+      "PACKAGES\\LAWNSTRINGS-DE-DE.RTON",
+      "PACKAGES\\LAWNSTRINGS-EN-US.RTON",
+      "PACKAGES\\LAWNSTRINGS-ES-ES.RTON",
+      "PACKAGES\\LAWNSTRINGS-FR-FR.RTON",
+      "PACKAGES\\LAWNSTRINGS-IT-IT.RTON",
+      "PACKAGES\\LAWNSTRINGS-PT-BR.RTON",
+      "PACKAGES\\LEVELS\\DINO_BULLY_TEST.RTON",
+      "PACKAGES\\PROPERTYSHEETS.RTON",
+      "PACKAGES\\ZOMBIEPROPERTIES.RTON",
+      "PACKAGES\\ZOMBIETYPES.RTON"
+    ],
+    "plant_visibility_balances_and_canceled_player_toggle_byte_unchanged": true,
+    "android_runtime_tested": false
+  },
+  "native": {
+    "passed": true,
+    "cases": [
+      "private_object_tail_only",
+      "legacy_bully98_state_combinations_base_only",
+      "legacy_saved_skill_state_recovery",
+      "legacy_private_event_rejected",
+      "all_13_nonplaying_states_no_skill",
+      "stale_summon_event_before_game_rejected",
+      "15_second_simulation_timer",
+      "eating_defer_no_accumulation",
+      "cast_immediately_after_eating",
+      "reset_when_cast_begins",
+      "5_dinosaurs_times5_rows",
+      "duplicate_impact_guard",
+      "animation_end_resume",
+      "dead_state_no_summon",
+      "foreign_events_chain_base",
+      "ordinary_class_state_registration",
+      "stack_and_callee_saved_registers"
+    ],
+    "engine_helpers_stubbed": true,
+    "native_y_to_row_conversion_executed": true,
+    "native_property_subtype_resolver_executed": true,
+    "android_runtime_tested": false
+  },
+  "resources": {
+    "passed": true,
+    "independent_type_properties_and_animation_refs": true,
+    "new_pam_three_layer_registration": true,
+    "all_pam_images_valid_three_resolutions": true,
+    "portrait_alias_bounds_valid_three_resolutions": true,
+    "all_resource_and_audio_groups_registered": true,
+    "unique_localized_name_and_descriptions": true
+  },
+  "browser_python_identical_verified": true,
+  "input_native_sha256": "d593cb94939a0ca1fcfba4ab4b9e5791933b56f8d4d151fedddfde98a3a2b197",
+  "output_native_sha256": "516c0b6203956a0079a6acba2da91ac05e4caf042cd388b7a032a8f921302234",
+  "patcher_python_verified": true,
+  "android_runtime_tested": false
+}
