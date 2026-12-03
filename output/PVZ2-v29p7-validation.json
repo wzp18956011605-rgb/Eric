@@ -5,12 +5,14 @@
     "passed": true,
     "base": "29.6.5 cumulative from29.4",
     "dazeychain_cost": 175,
+    "phatbeet_cost": 175,
+    "old_phatbeet_cost": 150,
     "all_three_normal_petals_stalled_duration": 0.2,
     "old_normal_slow_duration": 0.8,
     "normal_damage_cooldowns_and_special_puffs_unchanged": true,
     "other_plant_properties_projectiles_and_levels_unchanged": true,
     "all_graphics_and_40_percent_larger_hatchlings_unchanged": true,
-    "six_dinomate_description_headers_updated_entry_and20s": true,
+    "six_dinomate_description_headers_updated_entry_and30s": true,
     "android_runtime_tested": false
   },
   "native": {
@@ -24,8 +26,8 @@
       "stale_summon_event_before_game_rejected",
       "entry_cast_first_live_update",
       "inactive_spawn_does_not_cast",
-      "20_second_simulation_timer",
-      "consecutive_casts_at_exact20s",
+      "30_second_simulation_timer",
+      "consecutive_casts_at_exact30s",
       "first_entry_cast_defers_during_eating",
       "eating_defer_no_accumulation",
       "cast_immediately_after_eating",
@@ -82,7 +84,7 @@
       "sha256": "45029675ef25b9b2c017fb59c966b03c647014acf717e9b7133699ae41452221"
     }
   ],
-  "output_native_sha256": "415baf94ebf7ffb7c10ea22da0e093dac5816df57c0ea3f2680326bfb75b4421",
+  "output_native_sha256": "054d6f05a6698fb6efc074ee299500e6e09960b9abaebecddbbb285a3c83b506",
   "python_patch_both_inputs_verified": true,
   "android_runtime_tested": false
 }
