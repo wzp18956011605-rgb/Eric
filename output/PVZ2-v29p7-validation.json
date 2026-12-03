@@ -1,0 +1,88 @@
+{
+  "version": "29.7",
+  "status": "trial",
+  "data": {
+    "passed": true,
+    "base": "29.6.5 cumulative from29.4",
+    "dazeychain_cost": 175,
+    "all_three_normal_petals_stalled_duration": 0.2,
+    "old_normal_slow_duration": 0.8,
+    "normal_damage_cooldowns_and_special_puffs_unchanged": true,
+    "other_plant_properties_projectiles_and_levels_unchanged": true,
+    "all_graphics_and_40_percent_larger_hatchlings_unchanged": true,
+    "six_dinomate_description_headers_updated_entry_and20s": true,
+    "android_runtime_tested": false
+  },
+  "native": {
+    "passed": true,
+    "cases": [
+      "private_object_tail_only",
+      "legacy_bully98_state_combinations_base_only",
+      "legacy_saved_skill_state_recovery",
+      "legacy_private_event_rejected",
+      "all_13_nonplaying_states_no_skill",
+      "stale_summon_event_before_game_rejected",
+      "entry_cast_first_live_update",
+      "inactive_spawn_does_not_cast",
+      "20_second_simulation_timer",
+      "consecutive_casts_at_exact20s",
+      "first_entry_cast_defers_during_eating",
+      "eating_defer_no_accumulation",
+      "cast_immediately_after_eating",
+      "reset_when_cast_begins",
+      "5_dinosaurs_times5_rows",
+      "duplicate_impact_guard",
+      "animation_end_resume",
+      "dead_state_no_summon",
+      "foreign_events_chain_base",
+      "ordinary_class_state_registration",
+      "stack_and_callee_saved_registers"
+    ],
+    "engine_helpers_stubbed": true,
+    "native_y_to_row_conversion_executed": true,
+    "native_property_subtype_resolver_executed": true,
+    "android_runtime_tested": false
+  },
+  "resources": {
+    "passed": true,
+    "independent_type_properties_and_animation_refs": true,
+    "new_pam_three_layer_registration": true,
+    "all_pam_images_valid_three_resolutions": true,
+    "portrait_alias_bounds_valid_three_resolutions": true,
+    "all_resource_and_audio_groups_registered": true,
+    "unique_localized_name_and_descriptions": true
+  },
+  "companions": {
+    "passed": true,
+    "main_body_timing_and_events_preserved": 797,
+    "shoulder_joint_frames_checked": 796,
+    "shoulder_stays_upright_during_arm_raise": true,
+    "head_child_attached_to_original_skull": true,
+    "two_connected_whole_juvenile_poses_no_neck_seam": true,
+    "head_and_shoulder_separate_glance_phases": true,
+    "cosmetic_children_no_gameplay_events": true,
+    "android_runtime_tested": false
+  },
+  "eyelids": {
+    "passed": true,
+    "eye_top_texture_regions_excluded_three_resolutions": true,
+    "visible_eye_bottoms_source_stock_atlas_exact": true,
+    "zombie_texture_packets_byte_identical_to29p6p3": true,
+    "lids_and_pupils_and_whole_animation_preserved": true,
+    "no_reintroduced_hairy_brows": true,
+    "android_runtime_tested": false
+  },
+  "input_native_versions": [
+    {
+      "label": "29.4配套库",
+      "sha256": "d593cb94939a0ca1fcfba4ab4b9e5791933b56f8d4d151fedddfde98a3a2b197"
+    },
+    {
+      "label": "29.6至29.6.5配套库",
+      "sha256": "45029675ef25b9b2c017fb59c966b03c647014acf717e9b7133699ae41452221"
+    }
+  ],
+  "output_native_sha256": "415baf94ebf7ffb7c10ea22da0e093dac5816df57c0ea3f2680326bfb75b4421",
+  "python_patch_both_inputs_verified": true,
+  "android_runtime_tested": false
+}
