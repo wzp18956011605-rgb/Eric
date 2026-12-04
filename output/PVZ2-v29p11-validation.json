@@ -1,0 +1,93 @@
+{
+  "version": "29.11",
+  "native": {
+    "passed": true,
+    "original_entries": 191,
+    "extended_entries": 192,
+    "sweetpea_id": 192,
+    "hotdate_id": 122,
+    "all_original_pairs_unchanged": true,
+    "actual_native_tree_insert_balance_copy_and_lookup_executed": true,
+    "both_directions_tested_for_every_entry": true,
+    "stubbed": "C library memory functions and allocation only",
+    "android_runtime_tested": false,
+    "libc_calls": {
+      "0x5699f0": 387,
+      "0x56ead0": 5405,
+      "0x573c70": 2,
+      "0x569e60": 193
+    }
+  },
+  "data": {
+    "passed": true,
+    "base": "29.10.2",
+    "references": {
+      "sweetpea": "RTID(sweetpea@PlantTypes)",
+      "hotdate": "RTID(hotdate@PlantTypes)"
+    },
+    "restored_original_tables": [
+      "PLANTTYPES",
+      "PLANTPROPERTIES",
+      "PLANTLEVELS",
+      "PLANTALMANACDATA"
+    ],
+    "sweetpea_gameplay_preserved": true,
+    "both_in_PlantTypeOrder": true,
+    "six_locales": [
+      "PACKAGES\\LAWNSTRINGS-DE-DE.RTON",
+      "PACKAGES\\LAWNSTRINGS-EN-US.RTON",
+      "PACKAGES\\LAWNSTRINGS-ES-ES.RTON",
+      "PACKAGES\\LAWNSTRINGS-FR-FR.RTON",
+      "PACKAGES\\LAWNSTRINGS-IT-IT.RTON",
+      "PACKAGES\\LAWNSTRINGS-PT-BR.RTON"
+    ],
+    "trial_level": "PACKAGES\\LEVELS\\DINO_BULLY_TEST.RTON",
+    "first_and_replay_reward": "sweetpea",
+    "trial_presets": [
+      "sweetpea",
+      "hotdate"
+    ],
+    "cards": [
+      {
+        "resolution": 384,
+        "sweetpea_image_id": "IMAGE_UI_PACKETS_SWEETPEA",
+        "hotdate_original_pixels_restored": true,
+        "all_existing_atlas_payloads_byte_unchanged": true,
+        "atlas_indices_checked": true
+      },
+      {
+        "resolution": 768,
+        "sweetpea_image_id": "IMAGE_UI_PACKETS_SWEETPEA",
+        "hotdate_original_pixels_restored": true,
+        "all_existing_atlas_payloads_byte_unchanged": true,
+        "atlas_indices_checked": true
+      },
+      {
+        "resolution": 1536,
+        "sweetpea_image_id": "IMAGE_UI_PACKETS_SWEETPEA",
+        "hotdate_original_pixels_restored": true,
+        "all_existing_atlas_payloads_byte_unchanged": true,
+        "atlas_indices_checked": true
+      }
+    ],
+    "modified_package_entries": [
+      "PACKAGES\\LAWNSTRINGS-DE-DE.RTON",
+      "PACKAGES\\LAWNSTRINGS-EN-US.RTON",
+      "PACKAGES\\LAWNSTRINGS-ES-ES.RTON",
+      "PACKAGES\\LAWNSTRINGS-FR-FR.RTON",
+      "PACKAGES\\LAWNSTRINGS-IT-IT.RTON",
+      "PACKAGES\\LAWNSTRINGS-PT-BR.RTON",
+      "PACKAGES\\LEVELS\\DINO_BULLY_TEST.RTON",
+      "PACKAGES\\PLANTALMANACDATA.RTON",
+      "PACKAGES\\PLANTLEVELS.RTON",
+      "PACKAGES\\PLANTPROPERTIES.RTON",
+      "PACKAGES\\PLANTTYPES.RTON",
+      "PACKAGES\\PROPERTYSHEETS.RTON"
+    ],
+    "android_runtime_tested": false
+  },
+  "patch_python_validated": true,
+  "patch_javascript_validated": true,
+  "wrong_input_rejected": true,
+  "android_runtime_tested": false
+}
