@@ -1,0 +1,85 @@
+{
+  "type": "animation mock-up only, not game installation",
+  "six_designs": [
+    "basic",
+    "bamboo basket",
+    "blue-white porcelain jar",
+    "bronze ding",
+    "flag",
+    "reference armored general"
+  ],
+  "basic_skeleton": "original30fps tutorial zombie walk PAM, unchanged joints and native face textures",
+  "general": "reference-based12-part cutout, occluded joint ends reconstructed for animation; original costume layout retained",
+  "general_weapon": "purple round hammer with gold fittings and short silver handle",
+  "no_APK_OBB_native_library_or_game_resources_modified": true,
+  "all60_general_attack_frames_fit_canvas": true,
+  "outputs": [
+    {
+      "file": "GreatWall-Zombies-Native-Style-Walk-Preview.gif",
+      "frames": 45,
+      "sha256": "03147cdce57694faf6518ea42929afbf454aa118ee5b6e6ce609340d6aee6a48"
+    },
+    {
+      "file": "GreatWall-Zombies-Scene-Mockup.gif",
+      "frames": 45,
+      "sha256": "7037e9b445f3e8e3f7a9cdcaab54dddb0221b42afd655d57c34c9e648cb3d853"
+    },
+    {
+      "file": "GreatWall-General-Reference-Hammer-Preview.gif",
+      "frames": 30,
+      "sha256": "c909319cae0d3cb6982fe50404f0202bd2495fa472a3cbf5bd1c5afc7268e126"
+    },
+    {
+      "file": "GreatWall-Zombies-Scene-Mockup.mp4",
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "duration": "3.000000",
+            "nb_frames": "90"
+          }
+        ]
+      },
+      "sha256": "a016e02287882bd1170a3555ee6ff9a7042b1e6b854020e1fd7207998d50fa01"
+    },
+    {
+      "file": "GreatWall-Zombies-Native-Style-Walk-Preview.mp4",
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1440,
+            "height": 530,
+            "duration": "3.000000",
+            "nb_frames": "90"
+          }
+        ]
+      },
+      "sha256": "23d3ac42f59166cbf8e34c64cb93b8027b42cf73acad601be47f5018ba1f9c61"
+    },
+    {
+      "file": "GreatWall-General-Reference-Hammer-Preview.mp4",
+      "video": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 600,
+            "height": 600,
+            "duration": "2.000000",
+            "nb_frames": "60"
+          }
+        ]
+      },
+      "sha256": "819101f279e85a2d2fdbf697154cc89884b700370e3fdda64a5d0952b3d6f2f6"
+    }
+  ],
+  "GIFs_use_shared_palette_to_avoid_background_flicker": true
+}
