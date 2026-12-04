@@ -1,0 +1,15 @@
+29.10.1 → 29.10.2 寻龙师图鉴Missing文字和空白缩略图修复（仅OBB）
+
+上次把ZombieType和引用改成dino_seeker，但遗漏了游戏按TypeName自动拼出的图鉴文字键和头像ID，因此出现Missing ZOMBIE_DINO_SEEKER…与底部紫色X。本次补齐关联。
+
+修复内容：
+- 六种语言各补齐五种寻龙师的名称、技能介绍和第二段剧情，共90个文字键，沿用29.10.1新文案。
+- 1536/768/384三档各补齐五个IMAGE_UI_ALMANAC_PACKETS_ZOMBIES_DINO_SEEKER…头像资源ID，直接关联原来正确的五种头像图集区域。
+- 保留旧键和旧头像ID，不修改原头像像素和图集，不改模型、动画或数值。
+- 关卡引用保留dino_seeker、dino_seeker_1～4；圣骑士和教皇的新介绍与剧情保留。
+
+已经装好29.10.1及配套lib的：本次只换OBB，不需要再换lib。
+覆盖本包Overlay/Packet/Packages.rsgp和Overlay/Packet/__MANIFESTGROUP__.rsgp到已解包OBB的对应位置，保留其他文件后按原流程重打包；不需要改StructInfo。结束游戏旧进程后重开图鉴。
+尚未安装29.10.1的：先完成29.10.1的lib与资源更新，再覆盖本修复包；本包不是独立完整游戏。
+
+检查方式已改为从实际五个ZombieType.TypeName生成游戏预期名称键、介绍键和头像ID，逐一验证六语言/三档分辨率，避免再次只检查旧名称。RTON/RSGP往返一致、旧资源记录原样保留、其他包条目逐字节一致、ZIP CRC及SHA256均通过。尚未安卓实机验证。
