@@ -1,0 +1,1790 @@
+{
+  "version": "29.10",
+  "status": "trial",
+  "native": {
+    "passed": true,
+    "cases": [
+      "private_object_tail_only",
+      "legacy_bully98_state_combinations_base_only",
+      "legacy_saved_skill_state_recovery",
+      "legacy_private_event_rejected",
+      "all_13_nonplaying_states_no_skill",
+      "stale_summon_event_before_game_rejected",
+      "no_offscreen_entry_cast",
+      "ninth_column_boundary_via_real_native_converter",
+      "subsequent_any_lawn_column",
+      "four_native_dinos_uniform_random",
+      "four_TypeNames_first_and_30s_casts_all5rows_short_long_strings_no_RNG",
+      "generic_ignores_stale_property_marker",
+      "inactive_spawn_does_not_cast",
+      "30_second_simulation_timer",
+      "consecutive_casts_at_exact30s",
+      "first_entry_cast_defers_during_eating",
+      "eating_defer_no_accumulation",
+      "cast_immediately_after_eating",
+      "reset_when_cast_begins",
+      "4_dinosaurs_times5_rows",
+      "duplicate_impact_guard",
+      "animation_end_resume",
+      "dead_state_no_summon",
+      "foreign_events_chain_base",
+      "ordinary_class_state_registration",
+      "stack_and_callee_saved_registers"
+    ],
+    "engine_helpers_stubbed": true,
+    "native_y_to_row_conversion_executed": true,
+    "native_x_to_column_conversion_executed": true,
+    "native_property_subtype_resolver_executed": true,
+    "android_runtime_tested": false
+  },
+  "summoned_dinosaurs": {
+    "passed": true,
+    "native_enum_switch_and_original_string_assignment_executed": {
+      "0": "dinoraptor",
+      "1": "dinostego",
+      "2": "dinoptero",
+      "3": "dinotyranno",
+      "4": "dinoankylo",
+      "10": "dm_raptor",
+      "11": "dm_stego",
+      "13": "dm_tyranno",
+      "14": "dm_ankylo",
+      "12": "",
+      "9": "",
+      "15": ""
+    },
+    "five_original_completion_callbacks_including_charmed_rex_executed": true,
+    "all_four_native_retreat_states_verified": {
+      "raptor": 5,
+      "stego": 11,
+      "tyranno": 13,
+      "ankylo": 9
+    },
+    "private_TypeName_exact_short_and_long_guards": true,
+    "original_callbacks_accounting_and_state_transitions_run_before_private_retreat": true,
+    "ordinary_dinosaurs_never_forced_to_exit": true,
+    "invalid_and_expired_weak_type_rejected": true,
+    "stale_state_guard": true,
+    "stack_and_all_callee_saved_registers_preserved": true,
+    "engine_dependencies_mocked": true,
+    "android_runtime_tested": false
+  },
+  "almanac": {
+    "UTF32_wchar_bytes": 4,
+    "real_native_wide_string_constructor_executed": 248,
+    "real_widget_constructor_executed": 7,
+    "old_ASCII_formatter_garbling_reproduced": true,
+    "widget_storage_integration": [
+      {
+        "HP": 0,
+        "widget_UTF32_hex": "30000000",
+        "long_string": false
+      },
+      {
+        "HP": 190,
+        "widget_UTF32_hex": "310000003900000030000000",
+        "long_string": false
+      },
+      {
+        "HP": 1800,
+        "widget_UTF32_hex": "31000000380000003000000030000000",
+        "long_string": false
+      },
+      {
+        "HP": 3600,
+        "widget_UTF32_hex": "33000000360000003000000030000000",
+        "long_string": false
+      },
+      {
+        "HP": 9999,
+        "widget_UTF32_hex": "39000000390000003900000039000000",
+        "long_string": false
+      },
+      {
+        "HP": 10000,
+        "widget_UTF32_hex": "3100000030000000300000003000000030000000",
+        "long_string": true
+      },
+      {
+        "HP": 999999,
+        "widget_UTF32_hex": "390000003900000039000000390000003900000039000000",
+        "long_string": true
+      }
+    ],
+    "actual_stat_type_enum_from_native_registration": {
+      "damage": 0,
+      "armor": 2,
+      "toughness": 1,
+      "recharge": 3,
+      "area": 4,
+      "range": 5,
+      "speed": 6,
+      "variable": 7,
+      "suncost": 8,
+      "sunprod": 9,
+      "plantfoodpower": 10,
+      "armingtime": 11,
+      "special": 12,
+      "family": 13,
+      "masterypiercing": 14,
+      "masteryboost": 15,
+      "masteryhealth": 16
+    },
+    "old_guard_failure_reproduced_and_fixed": true,
+    "actual_constructor_callsite_and_string_move_executed": true,
+    "passed": true,
+    "entries": 207,
+    "non_boss": 196,
+    "bosses_excluded": 11,
+    "all5_dinomates_display1800": true,
+    "body_plus_all_initial_armor": true,
+    "plant_and_other_stat_text_unmodified": true,
+    "ratio_bar_unmodified": true,
+    "callee_saved_registers_stack_and_source_string_preserved": true,
+    "native_hook_executed_with_registry_allocator_and_wmemcpy_stubs": true,
+    "android_runtime_tested": false,
+    "values": [
+      {
+        "type": "tutorial",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "tutorial_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "tutorial_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "tutorial_armor4",
+        "body": 190,
+        "armor": 2200.0,
+        "display": "2390",
+        "boss": false
+      },
+      {
+        "type": "tutorial_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "tutorial_flag_veteran",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "tutorial_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "tutorial_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "vase_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "mummy",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "mummy_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "mummy_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "mummy_armor4",
+        "body": 190,
+        "armor": 2200.0,
+        "display": "2390",
+        "boss": false
+      },
+      {
+        "type": "mummy_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "mummy_flag_veteran",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "ra",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "camel_almanac",
+        "body": 170,
+        "armor": 0,
+        "display": "170",
+        "boss": false
+      },
+      {
+        "type": "explorer",
+        "body": 250,
+        "armor": 0,
+        "display": "250",
+        "boss": false
+      },
+      {
+        "type": "explorer_veteran",
+        "body": 650,
+        "armor": 0,
+        "display": "650",
+        "boss": false
+      },
+      {
+        "type": "tomb_raiser",
+        "body": 380,
+        "armor": 0,
+        "display": "380",
+        "boss": false
+      },
+      {
+        "type": "pharaoh",
+        "body": 290,
+        "armor": 1200.0,
+        "display": "1490",
+        "boss": false
+      },
+      {
+        "type": "egypt_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "egypt_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_egypt",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "pirate",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "pirate_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "pirate_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "pirate_armor4",
+        "body": 190,
+        "armor": 2200.0,
+        "display": "2390",
+        "boss": false
+      },
+      {
+        "type": "pirate_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "pirate_flag_veteran",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "swashbuckler",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "seagull",
+        "body": 270,
+        "armor": 0,
+        "display": "270",
+        "boss": false
+      },
+      {
+        "type": "pelican",
+        "body": 270,
+        "armor": 0,
+        "display": "270",
+        "boss": false
+      },
+      {
+        "type": "barrelroller",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "pirate_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "cannon",
+        "body": 600,
+        "armor": 0,
+        "display": "600",
+        "boss": false
+      },
+      {
+        "type": "pirate_captain",
+        "body": 420,
+        "armor": 0,
+        "display": "420",
+        "boss": false
+      },
+      {
+        "type": "pirate_captain_parrot",
+        "body": 300,
+        "armor": 0,
+        "display": "300",
+        "boss": false
+      },
+      {
+        "type": "pirate_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_pirate",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "cowboy",
+        "body": 190,
+        "armor": 100.0,
+        "display": "290",
+        "boss": false
+      },
+      {
+        "type": "cowboy_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "cowboy_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "cowboy_armor4",
+        "body": 190,
+        "armor": 2200.0,
+        "display": "2390",
+        "boss": false
+      },
+      {
+        "type": "cowboy_flag",
+        "body": 190,
+        "armor": 100.0,
+        "display": "290",
+        "boss": false
+      },
+      {
+        "type": "cowboy_flag_veteran",
+        "body": 350,
+        "armor": 100.0,
+        "display": "450",
+        "boss": false
+      },
+      {
+        "type": "prospector",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "piano",
+        "body": 840,
+        "armor": 0,
+        "display": "840",
+        "boss": false
+      },
+      {
+        "type": "poncho",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "chicken_farmer",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "chicken",
+        "body": 1,
+        "armor": 0,
+        "display": "1",
+        "boss": false
+      },
+      {
+        "type": "west_bull",
+        "body": 1300,
+        "armor": 0,
+        "display": "1300",
+        "boss": false
+      },
+      {
+        "type": "west_bull_veteran",
+        "body": 1400,
+        "armor": 0,
+        "display": "1400",
+        "boss": false
+      },
+      {
+        "type": "west_bullrider",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "cowboy_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_cowboy",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "treasureyeti",
+        "body": 700,
+        "armor": 0,
+        "display": "700",
+        "boss": false
+      },
+      {
+        "type": "future",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "future_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "future_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "future_armor4",
+        "body": 190,
+        "armor": 2200.0,
+        "display": "2390",
+        "boss": false
+      },
+      {
+        "type": "future_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "future_flag_veteran",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "future_jetpack",
+        "body": 320,
+        "armor": 0,
+        "display": "320",
+        "boss": false
+      },
+      {
+        "type": "future_jetpack_veteran",
+        "body": 390,
+        "armor": 0,
+        "display": "390",
+        "boss": false
+      },
+      {
+        "type": "future_protector",
+        "body": 500,
+        "armor": 0,
+        "display": "500",
+        "boss": false
+      },
+      {
+        "type": "future_imp",
+        "body": 270,
+        "armor": 0,
+        "display": "270",
+        "boss": false
+      },
+      {
+        "type": "mech_cone",
+        "body": 2500,
+        "armor": 0,
+        "display": "2500",
+        "boss": false
+      },
+      {
+        "type": "disco_mech",
+        "body": 2000,
+        "armor": 0,
+        "display": "2000",
+        "boss": false
+      },
+      {
+        "type": "future_jetpack_disco",
+        "body": 320,
+        "armor": 0,
+        "display": "320",
+        "boss": false
+      },
+      {
+        "type": "football_mech",
+        "body": 2000,
+        "armor": 0,
+        "display": "2000",
+        "boss": false
+      },
+      {
+        "type": "future_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_future",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "dark",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "dark_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "dark_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "dark_armor3",
+        "body": 190,
+        "armor": 3200.0,
+        "display": "3390",
+        "boss": false
+      },
+      {
+        "type": "dark_armor4",
+        "body": 190.0,
+        "armor": 1600.0,
+        "display": "1790",
+        "boss": false
+      },
+      {
+        "type": "dark_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "dark_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "dark_juggler",
+        "body": 420,
+        "armor": 0,
+        "display": "420",
+        "boss": false
+      },
+      {
+        "type": "dark_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "dark_wizard",
+        "body": 490,
+        "armor": 0,
+        "display": "490",
+        "boss": false
+      },
+      {
+        "type": "dark_king",
+        "body": 1000,
+        "armor": 0,
+        "display": "1000",
+        "boss": false
+      },
+      {
+        "type": "dark_pope",
+        "body": 6000,
+        "armor": 0,
+        "display": "6000",
+        "boss": false
+      },
+      {
+        "type": "dark_imp_dragon",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_dark",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "beach",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "beach_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "beach_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "beach_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "beach_fem",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "beach_fem_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "beach_fem_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "beach_snorkel",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "beach_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "beach_surfer",
+        "body": 350,
+        "armor": 1400.0,
+        "display": "1750",
+        "boss": false
+      },
+      {
+        "type": "beach_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "beach_fisherman",
+        "body": 1000,
+        "armor": 0,
+        "display": "1000",
+        "boss": false
+      },
+      {
+        "type": "beach_octopus",
+        "body": 910,
+        "armor": 0,
+        "display": "910",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_beach",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "iceage",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "iceage_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "iceage_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "iceage_armor3",
+        "body": 190,
+        "armor": 1600.0,
+        "display": "1790",
+        "boss": false
+      },
+      {
+        "type": "iceage_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "iceage_hunter",
+        "body": 700,
+        "armor": 0,
+        "display": "700",
+        "boss": false
+      },
+      {
+        "type": "iceage_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "iceage_dodo",
+        "body": 490,
+        "armor": 0,
+        "display": "490",
+        "boss": false
+      },
+      {
+        "type": "iceage_troglobite",
+        "body": 470,
+        "armor": 0,
+        "display": "470",
+        "boss": false
+      },
+      {
+        "type": "iceage_weaselhoarder",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "iceage_weasel",
+        "body": 40,
+        "armor": 0,
+        "display": "40",
+        "boss": false
+      },
+      {
+        "type": "iceage_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_iceage",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "lostcity",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "lostcity_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "lostcity_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "lostcity_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "lostcity_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "lostcity_lostpilot",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "lostcity_excavator",
+        "body": 350,
+        "armor": 1.0,
+        "display": "351",
+        "boss": false
+      },
+      {
+        "type": "lostcity_jane",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "lostcity_bug",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "lostcity_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "lostcity_impporter",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "lostcity_relichunter",
+        "body": 760,
+        "armor": 0,
+        "display": "760",
+        "boss": false
+      },
+      {
+        "type": "lostcity_crystalskull",
+        "body": 250,
+        "armor": 0,
+        "display": "250",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_lostcity",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "eighties",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "eighties_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "eighties_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "eighties_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "eighties_punk",
+        "body": 250,
+        "armor": 0,
+        "display": "250",
+        "boss": false
+      },
+      {
+        "type": "eighties_glitter",
+        "body": 490,
+        "armor": 0,
+        "display": "490",
+        "boss": false
+      },
+      {
+        "type": "eighties_mc",
+        "body": 250,
+        "armor": 0,
+        "display": "250",
+        "boss": false
+      },
+      {
+        "type": "eighties_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "eighties_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "eighties_breakdancer",
+        "body": 250,
+        "armor": 0,
+        "display": "250",
+        "boss": false
+      },
+      {
+        "type": "eighties_arcade",
+        "body": 490,
+        "armor": 0,
+        "display": "490",
+        "boss": false
+      },
+      {
+        "type": "eighties_8bit",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "eighties_boombox",
+        "body": 250,
+        "armor": 0,
+        "display": "250",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_eighties",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "dino",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "dino_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "dino_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "dino_armor3",
+        "body": 190,
+        "armor": 1800.0,
+        "display": "1990",
+        "boss": false
+      },
+      {
+        "type": "dino_armor4",
+        "body": 190,
+        "armor": 2200.0,
+        "display": "2390",
+        "boss": false
+      },
+      {
+        "type": "dino_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "dino_flag_veteran",
+        "body": 350,
+        "armor": 0,
+        "display": "350",
+        "boss": false
+      },
+      {
+        "type": "dino_imp",
+        "body": 100,
+        "armor": 0,
+        "display": "100",
+        "boss": false
+      },
+      {
+        "type": "dino_gargantuar",
+        "body": 5400,
+        "armor": 0,
+        "display": "5400",
+        "boss": false
+      },
+      {
+        "type": "dino_bully",
+        "body": 1100,
+        "armor": 0,
+        "display": "1100",
+        "boss": false
+      },
+      {
+        "type": "dino_mate",
+        "body": 1800,
+        "armor": 0,
+        "display": "1800",
+        "boss": false
+      },
+      {
+        "type": "dino_mate_1",
+        "body": 1800,
+        "armor": 0,
+        "display": "1800",
+        "boss": false
+      },
+      {
+        "type": "dino_mate_2",
+        "body": 1800,
+        "armor": 0,
+        "display": "1800",
+        "boss": false
+      },
+      {
+        "type": "dino_mate_3",
+        "body": 1800,
+        "armor": 0,
+        "display": "1800",
+        "boss": false
+      },
+      {
+        "type": "dino_mate_4",
+        "body": 1800,
+        "armor": 0,
+        "display": "1800",
+        "boss": false
+      },
+      {
+        "type": "dino_bully_veteran",
+        "body": 2470,
+        "armor": 0,
+        "display": "2470",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_dino",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      },
+      {
+        "type": "modern_newspaper",
+        "body": 460,
+        "armor": 800.0,
+        "display": "1260",
+        "boss": false
+      },
+      {
+        "type": "newspaper_veteran",
+        "body": 490,
+        "armor": 1800.0,
+        "display": "2290",
+        "boss": false
+      },
+      {
+        "type": "modern_balloon",
+        "body": 250,
+        "armor": 650.0,
+        "display": "900",
+        "boss": false
+      },
+      {
+        "type": "modern_allstar",
+        "body": 1100,
+        "armor": 0,
+        "display": "1100",
+        "boss": false
+      },
+      {
+        "type": "modern_superfanimp",
+        "body": 270,
+        "armor": 0,
+        "display": "270",
+        "boss": false
+      },
+      {
+        "type": "general_treadmill_phase3",
+        "body": 15000,
+        "armor": 0,
+        "display": "15000",
+        "boss": false
+      },
+      {
+        "type": "general_zmech_phase3",
+        "body": 14000,
+        "armor": 0,
+        "display": "14000",
+        "boss": false
+      },
+      {
+        "type": "caketank",
+        "body": 3330,
+        "armor": 0,
+        "display": "3330",
+        "boss": false
+      },
+      {
+        "type": "imppear_imp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "roman",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "roman_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "roman_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "roman_armor3",
+        "body": 190,
+        "armor": 1950.0,
+        "display": "2140",
+        "boss": false
+      },
+      {
+        "type": "roman_armor4",
+        "body": 190,
+        "armor": 2200.0,
+        "display": "2390",
+        "boss": false
+      },
+      {
+        "type": "roman_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "roman_healer",
+        "body": 555,
+        "armor": 0,
+        "display": "555",
+        "boss": false
+      },
+      {
+        "type": "roman_shield_almanac",
+        "body": 170,
+        "armor": 0,
+        "display": "170",
+        "boss": false
+      },
+      {
+        "type": "roman_gargantuar",
+        "body": 3600,
+        "armor": 1800.0,
+        "display": "5400",
+        "boss": false
+      },
+      {
+        "type": "roman_imp",
+        "body": 270,
+        "armor": 0,
+        "display": "270",
+        "boss": false
+      },
+      {
+        "type": "roman_ballista",
+        "body": 2500,
+        "armor": 0,
+        "display": "2500",
+        "boss": false
+      },
+      {
+        "type": "roman_medusa",
+        "body": 750,
+        "armor": 0,
+        "display": "750",
+        "boss": false
+      },
+      {
+        "type": "general_caesar_phase3",
+        "body": 18000,
+        "armor": 0,
+        "display": "18000",
+        "boss": false
+      },
+      {
+        "type": "zcorp_imp",
+        "body": 1100,
+        "armor": 0,
+        "display": "1100",
+        "boss": false
+      },
+      {
+        "type": "zcorp_gargantuar",
+        "body": 2100,
+        "armor": 0,
+        "display": "2100",
+        "boss": false
+      },
+      {
+        "type": "zcorp",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "zcorp_fem",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "zcorp_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "zcorp_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "zcorp_fem_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "zcorp_fem_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "zcorp_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "zcorp_consultant",
+        "body": 460,
+        "armor": 0,
+        "display": "460",
+        "boss": false
+      },
+      {
+        "type": "zcorp_helpdesk",
+        "body": 600,
+        "armor": 600.0,
+        "display": "1200",
+        "boss": false
+      },
+      {
+        "type": "zcorp_racer_chair",
+        "body": 1300,
+        "armor": 0,
+        "display": "1300",
+        "boss": false
+      },
+      {
+        "type": "carnie",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "carnie_armor1",
+        "body": 190,
+        "armor": 370.0,
+        "display": "560",
+        "boss": false
+      },
+      {
+        "type": "carnie_armor2",
+        "body": 190,
+        "armor": 1100.0,
+        "display": "1290",
+        "boss": false
+      },
+      {
+        "type": "carnie_armor4",
+        "body": 190,
+        "armor": 2200.0,
+        "display": "2390",
+        "boss": false
+      },
+      {
+        "type": "carnie_flag",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "carnie_cannon",
+        "body": 1200,
+        "armor": 0,
+        "display": "1200",
+        "boss": false
+      },
+      {
+        "type": "carnie_imp",
+        "body": 190,
+        "armor": 1300.0,
+        "display": "1490",
+        "boss": false
+      },
+      {
+        "type": "carnie_imp_twins",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "carnie_gargantuar",
+        "body": 3600,
+        "armor": 0,
+        "display": "3600",
+        "boss": false
+      },
+      {
+        "type": "carnie_imp_split",
+        "body": 190,
+        "armor": 0,
+        "display": "190",
+        "boss": false
+      },
+      {
+        "type": "carnie_magician",
+        "body": 555,
+        "armor": 0,
+        "display": "555",
+        "boss": false
+      },
+      {
+        "type": "carnie_firebreather",
+        "body": 625,
+        "armor": 0,
+        "display": "625",
+        "boss": false
+      },
+      {
+        "type": "carnie_stiltwalker",
+        "body": 250,
+        "armor": 650.0,
+        "display": "900",
+        "boss": false
+      },
+      {
+        "type": "zombossmech_circus",
+        "body": null,
+        "armor": 0,
+        "display": "stock text unchanged",
+        "boss": true
+      }
+    ]
+  },
+  "resources": {
+    "passed": true,
+    "four_private_creatures": [
+      "dm_raptor",
+      "dm_stego",
+      "dm_tyranno",
+      "dm_ankylo"
+    ],
+    "private_resources_resolve_at_all_three_resolutions": true,
+    "all_original_manifest_resource_records_identical": true,
+    "all_original_PAM_and_texture_bytes_unchanged": true,
+    "all_other_package_entries_byte_unchanged": true,
+    "all_other_overlay_files_unchanged": true,
+    "normal_five_creature_types_properties_unchanged": true,
+    "private_resources_loaded_with_all_five_dinomates": true,
+    "all_dinomate_HP": {
+      "DinomateDefault": 1800,
+      "DinoMate1Default": 1800,
+      "DinoMate2Default": 1800,
+      "DinoMate3Default": 1800,
+      "DinoMate4Default": 1800
+    },
+    "android_runtime_tested": false
+  },
+  "art": {
+    "passed": true,
+    "style": "imagegen redrawn monochrome; original-alpha alignment",
+    "private_creatures": [
+      {
+        "type": "dm_raptor",
+        "source_type": "dinoraptor",
+        "group": "CreatureDinoRaptorGroup",
+        "private_popanim": "POPANIM_DM_RAPTOR",
+        "parts": 47,
+        "animation_frames_poses_commands_and_geometry_unchanged": true,
+        "original_PAM_and_atlases_byte_unchanged": true,
+        "textures": [
+          {
+            "res": 1536,
+            "original_files_unchanged": true,
+            "size": [
+              512,
+              512
+            ]
+          },
+          {
+            "res": 768,
+            "original_files_unchanged": true,
+            "size": [
+              256,
+              256
+            ]
+          },
+          {
+            "res": 384,
+            "original_files_unchanged": true,
+            "size": [
+              128,
+              128
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dm_stego",
+        "source_type": "dinostego",
+        "group": "CreatureDinoStegosaurusGroup",
+        "private_popanim": "POPANIM_DM_STEGO",
+        "parts": 67,
+        "animation_frames_poses_commands_and_geometry_unchanged": true,
+        "original_PAM_and_atlases_byte_unchanged": true,
+        "textures": [
+          {
+            "res": 1536,
+            "original_files_unchanged": true,
+            "size": [
+              1024,
+              1024
+            ]
+          },
+          {
+            "res": 768,
+            "original_files_unchanged": true,
+            "size": [
+              512,
+              512
+            ]
+          },
+          {
+            "res": 384,
+            "original_files_unchanged": true,
+            "size": [
+              256,
+              256
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dm_tyranno",
+        "source_type": "dinotyranno",
+        "group": "CreatureDinoRexGroup",
+        "private_popanim": "POPANIM_DM_TYRANNO",
+        "parts": 42,
+        "animation_frames_poses_commands_and_geometry_unchanged": true,
+        "original_PAM_and_atlases_byte_unchanged": true,
+        "textures": [
+          {
+            "res": 1536,
+            "original_files_unchanged": true,
+            "size": [
+              512,
+              1024
+            ]
+          },
+          {
+            "res": 768,
+            "original_files_unchanged": true,
+            "size": [
+              256,
+              512
+            ]
+          },
+          {
+            "res": 384,
+            "original_files_unchanged": true,
+            "size": [
+              128,
+              256
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dm_ankylo",
+        "source_type": "dinoankylo",
+        "group": "CreatureDinoAnkylosaurusGroup",
+        "private_popanim": "POPANIM_DM_ANKYLO",
+        "parts": 35,
+        "animation_frames_poses_commands_and_geometry_unchanged": true,
+        "original_PAM_and_atlases_byte_unchanged": true,
+        "textures": [
+          {
+            "res": 1536,
+            "original_files_unchanged": true,
+            "size": [
+              512,
+              1024
+            ]
+          },
+          {
+            "res": 768,
+            "original_files_unchanged": true,
+            "size": [
+              256,
+              512
+            ]
+          },
+          {
+            "res": 384,
+            "original_files_unchanged": true,
+            "size": [
+              128,
+              256
+            ]
+          }
+        ]
+      }
+    ],
+    "original_five_creature_types_unchanged": true,
+    "original_properties_all_unchanged": true,
+    "all_other_Packages_entries_byte_unchanged": true,
+    "android_runtime_tested": false
+  },
+  "native_inputs": [
+    {
+      "version": "29.9",
+      "sha256": "b4efc6f78809a7bbfd93d6835dc4e1dc137ebdc8517c491218289c753da1dfba"
+    },
+    {
+      "version": "29.9.1",
+      "sha256": "df1e8b3ecf90f0776be722c84f1da1c5ea2e55d956719cb1c03283b3c9a6e452"
+    },
+    {
+      "version": "29.9.2",
+      "sha256": "f45ce6264d414a0e7b6a74fd718d1983ec2f3c5997b2ebc87d12055aec3a35cc"
+    }
+  ],
+  "native_output_sha256": "2a985dc604b21399d3f99b4ba70e11951bd367f0919ee41c1e7dc1720fb56483",
+  "python_patch_all_inputs_duplicate_and_bad_input_verified": true,
+  "javascript_patch_all_three_inputs_duplicate_and_bad_input_verified": true,
+  "android_runtime_tested": false
+}
