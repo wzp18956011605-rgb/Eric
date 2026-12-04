@@ -10,5 +10,6 @@
   "android_runtime_tested": false,
   "crash_cause_confirmed": false,
   "patch_python_verified": true,
-  "patch_javascript_verified": true
+  "patch_javascript_verified": true,
+  "user_runtime_result": "Startup crash persists after 29.11.1 native trial"
 }
