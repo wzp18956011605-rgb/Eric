@@ -2477,27 +2477,27 @@
     "description_checks": [
       {
         "file": "PACKAGES\\LAWNSTRINGS-DE-DE.RTON",
-        "headers_and_descriptions_verified": 10
+        "headers_and_descriptions_verified": 14
       },
       {
         "file": "PACKAGES\\LAWNSTRINGS-EN-US.RTON",
-        "headers_and_descriptions_verified": 10
+        "headers_and_descriptions_verified": 14
       },
       {
         "file": "PACKAGES\\LAWNSTRINGS-ES-ES.RTON",
-        "headers_and_descriptions_verified": 10
+        "headers_and_descriptions_verified": 14
       },
       {
         "file": "PACKAGES\\LAWNSTRINGS-FR-FR.RTON",
-        "headers_and_descriptions_verified": 10
+        "headers_and_descriptions_verified": 14
       },
       {
         "file": "PACKAGES\\LAWNSTRINGS-IT-IT.RTON",
-        "headers_and_descriptions_verified": 10
+        "headers_and_descriptions_verified": 14
       },
       {
         "file": "PACKAGES\\LAWNSTRINGS-PT-BR.RTON",
-        "headers_and_descriptions_verified": 10
+        "headers_and_descriptions_verified": 14
       }
     ],
     "approved_description_strings": {
@@ -2510,10 +2510,16 @@
       "ZOMBIE_DINO_MATE_3_DESCRIPTION_HEADER": "Enters the last lawn column, then summons a Rex in its lane every 30 seconds. Waits until eating ends before summoning. Summoned dinosaurs are black and white, and leave after one ability. Its ground pound does not damage plants.",
       "ZOMBIE_DINO_MATE_3_DESCRIPTION": "Rex Dinoseeker calls his companion an excellent listener. It waits patiently for him to finish talking, then roars over the entire conversation. He takes this as agreement.",
       "ZOMBIE_DINO_MATE_4_DESCRIPTION_HEADER": "Enters the last lawn column, then summons an Ankylo in its lane every 30 seconds. Waits until eating ends before summoning. Summoned dinosaurs are black and white, and leave after one ability. Its ground pound does not damage plants.",
-      "ZOMBIE_DINO_MATE_4_DESCRIPTION": "Ankylo Dinoseeker once asked his companion to pass him a zombie. The zombie is still complaining about the delivery method."
+      "ZOMBIE_DINO_MATE_4_DESCRIPTION": "Ankylo Dinoseeker once asked his companion to pass him a zombie. The zombie is still complaining about the delivery method.",
+      "ZOMBIE_DARK_POPE_DESCRIPTION_HEADER": "Every 5 seconds, grants body armor to up to two Dark Ages Peasants, Coneheads, Bucketheads or Knights anywhere on the lawn. Keeps their existing headgear and does not heal them. Zombies already wearing this armor cannot receive another suit, but can be blessed again after it is lost. Magnet-shroom can remove the armor.",
+      "ZOMBIE_DARK_POPE_DESCRIPTION": "Zombie Pope insists every blessing is tailor-made. His tailor insists he only stocks one size. Neither sees a problem with this arrangement.",
+      "ZOMBIE_DARK_ARMOR4_DESCRIPTION_HEADER": "Protected by silver-and-gold body armor that falls away when destroyed. Magnet-shroom can remove the armor.",
+      "ZOMBIE_DARK_ARMOR4_DESCRIPTION": "Paladin Zombie spent years studying the code of chivalry. He has narrowed it down to two rules: stand up straight, and say 'please' before asking for brains."
     },
     "all_unapproved_fields_verified_against29p10": true,
-    "five_distinct_original_style_flavor_stories": true
+    "five_distinct_original_style_flavor_stories": true,
+    "pope_and_paladin_both_mechanics_and_flavor_fully_rewritten": true,
+    "no_HP_numbers_in_pope_or_paladin_description": true
   },
   "native_inputs": [
     {
