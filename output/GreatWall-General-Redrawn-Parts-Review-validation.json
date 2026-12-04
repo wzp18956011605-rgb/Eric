@@ -1,0 +1,19 @@
+{
+  "purpose": "complete redrawn animation components assembled to follow supplied reference identity; review draft",
+  "source_image_size": [
+    277,
+    278
+  ],
+  "source_image_used_only_for_reference_and_comparison": true,
+  "visible_source_fragments_not_used_as_character_parts": true,
+  "complete_redrawn_components": 12,
+  "additional_neck_overlap_layer": true,
+  "cape_is_thin_draped_cloth_not_a_backpack_or_hump": true,
+  "rig_units": "reference277x278 canvas",
+  "rest_pose_is_an_assembly_of_exported_redrawn_parts": true,
+  "animation_frames": 90,
+  "animation_fps": 30,
+  "GIF_frames": 45,
+  "no_game_installation": true,
+  "visual_one_to_one_fidelity_not_claimed_as_automatically_verified": true
+}
