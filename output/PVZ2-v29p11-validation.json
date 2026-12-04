@@ -89,5 +89,7 @@
   "patch_python_validated": true,
   "patch_javascript_validated": true,
   "wrong_input_rejected": true,
-  "android_runtime_tested": false
+  "android_runtime_tested": false,
+  "user_runtime_result": "Startup crash after loading bar fills, with both matching 29.11 lib and OBB installed",
+  "startup_trial_patch": "29.11.1; cause not confirmed without crash log"
 }

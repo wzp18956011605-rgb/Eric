@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "original_191_tree_entries_and_count_unchanged": true,
+  "all_191_stock_pairs_both_directions_executed": true,
+  "sweetpea_192_and_hotdate_122_independent": true,
+  "contains_and_unknown_names_tested": true,
+  "type_reference_to_id_direct_lookup_short_and_heap_strings_executed": true,
+  "reverse_unknown_id_retains_stock_empty_result": true,
+  "stubbed": "C library allocation/memory only; engine tree and mapping code executed",
+  "android_runtime_tested": false,
+  "crash_cause_confirmed": false,
+  "patch_python_verified": true,
+  "patch_javascript_verified": true
+}
