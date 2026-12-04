@@ -81,5 +81,8 @@
       "sha256": "819101f279e85a2d2fdbf697154cc89884b700370e3fdda64a5d0952b3d6f2f6"
     }
   ],
-  "GIFs_use_shared_palette_to_avoid_background_flicker": true
+  "GIFs_use_shared_palette_to_avoid_background_flicker": true,
+  "withdrawn": true,
+  "meets_requested_one_to_one_replica": false,
+  "withdrawal_reason": "AI-redrawn cutout parts changed the reference design and proportions; previous validation only checked encoding/motion, not reference fidelity"
 }
