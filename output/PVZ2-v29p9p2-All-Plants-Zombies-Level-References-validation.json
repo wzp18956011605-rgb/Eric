@@ -1,0 +1,26 @@
+{
+  "version": "29.9.2",
+  "plants": 184,
+  "zombies": 447,
+  "hidden_premium": 59,
+  "internal_or_disabled_plants": 9,
+  "all_aliases_exported_exactly_once": true,
+  "RTIDs_use_actual_alias_not_display_name": true,
+  "all_workbook_reference_cells_read_back_verified": true,
+  "source_packages_sha256": "a05daa4407d92004d0fb40a65649175f69ef0cd5e914eceba6d745c4fcf7aa73",
+  "sources": [
+    "PACKAGES/PLANTTYPES.RTON",
+    "PACKAGES/ZOMBIETYPES.RTON",
+    "PACKAGES/PROPERTYSHEETS.RTON",
+    "PACKAGES/LAWNSTRINGS-EN-US.RTON"
+  ],
+  "html_contains_all631_references": true,
+  "html_filter_logic_verified": true,
+  "browser_runtime_tested": false,
+  "preview_image_visually_checked": true,
+  "files_sha256": {
+    "PVZ2-v29p9p2-All-Plants-Zombies-Level-References.xlsx": "f0fe046dd47aa70f82059cd50bef85afb958786f25b69536705221122c02ff07",
+    "PVZ2-v29p9p2-All-Plants-Zombies-Level-References.html": "f2d9a3a5773ace50921ca879c83cc9c801552e004ceb9e977cf72c0c85b74bdb",
+    "PVZ2-v29p9p2-Level-References-Preview.png": "b9d43c566ca5698c00766ca71f4cae74eca040afa8ada2d964134c9953a47f67"
+  }
+}
