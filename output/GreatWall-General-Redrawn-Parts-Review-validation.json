@@ -9,6 +9,7 @@
   "complete_redrawn_components": 12,
   "additional_neck_overlap_layer": true,
   "cape_is_thin_draped_cloth_not_a_backpack_or_hump": true,
+  "width_revision": "Narrow shoulder,chest,hood,waist and upper-thigh overlap separately;retain height,face features,hammer and foot widths",
   "rig_units": "reference277x278 canvas",
   "rest_pose_is_an_assembly_of_exported_redrawn_parts": true,
   "animation_frames": 90,
