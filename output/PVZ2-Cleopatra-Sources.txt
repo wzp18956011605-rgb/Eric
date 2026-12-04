@@ -1,0 +1,22 @@
+埃及艳后僵尸 Cleopatra · 网上找回的素材
+
+已找到并下载可解包的资源，而不只是类型登记。
+来源：eyal282/GT000-Alos，Silver Thousand目录中的ZombieHeroCleopatraGroup.scg。
+固定版本：bfcc517fa0ae5042a7594dcf856e6634645feb6f。
+来源页面：https://github.com/eyal282/GT000-Alos/blob/bfcc517fa0ae5042a7594dcf856e6634645feb6f/Silver%20Thousand/main.675.com.ea.game.pvz2_gt.obb.bundle/packet/ZombieHeroCleopatraGroup.scg
+原文件SHA256：503f5870ac88cbbfa1c6a28971f8a15de08cfbf781d08df0d7c7f428495f2749
+
+内容：
+- Original/ZombieHeroCleopatraGroup.scg：下载的原资源容器。
+- Packets：从SCG提取的1536、768、Common三个原始RSGP数据包。
+- Extracted：解压后的两张PTX图集及原生PAM动画。
+- Metadata：各资源组的原资源ID、路径和裁切坐标，恢复资源登记时使用。
+- Parts-1536：94个透明PNG切片，由1536档图集按原坐标裁出。
+- Preview：由本包原生PAM和图集离线渲染的待机PNG及行走GIF。
+- Decoded-PAM.json：解析后的PAM数据。
+
+动画含idle、walk、eat、taunt、die和particles标签；原PAM有94个图像引用、95个子动画、513个主时间轴帧。本次找到1536/768两档图集，没有384档。
+素材来自公开社区模组仓库，未核实与EA最初版本逐字节一致。来源和原始文件保留，方便核对。
+这是提取素材包，不是当前29.9.2的OBB安装补丁。尚未改动当前游戏；实装还需补齐资源注册和检查原生ZombieHero行为兼容性。
+
+另查到terriblepepper/Body_PVZ项目中也有同名角色的walk/eat/death GIF，地址记录在download-sources.json；本包预览使用上面的PAM和PTX独立渲染。
