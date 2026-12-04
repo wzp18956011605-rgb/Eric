@@ -1,0 +1,26 @@
+29.10 → 29.10.1 寻龙师改名与关卡引用更新（lib＋OBB）
+
+“恐龙之友”改名为“寻龙师”。当前英文界面使用合成词Dinoseeker。
+本次正式更新关卡引用，五种对应如下：
+RTID(dino_seeker@ZombieTypes)：寻龙师 / Dinoseeker，随机召唤（不含翼龙）
+RTID(dino_seeker_1@ZombieTypes)：迅猛龙寻龙师 / Raptor Dinoseeker
+RTID(dino_seeker_2@ZombieTypes)：剑龙寻龙师 / Stego Dinoseeker
+RTID(dino_seeker_3@ZombieTypes)：霸王龙寻龙师 / Rex Dinoseeker
+RTID(dino_seeker_4@ZombieTypes)：甲龙寻龙师 / Ankylo Dinoseeker
+
+五种ZombieType别名和TypeName、图鉴排序、内置侏罗纪测试关的全部出怪引用均已更新，不再使用dino_mate系列关卡代码。自编关卡也请按上表改用新引用。
+同步修改六种语言资源中的五种名称及第一段技能介绍和第二段剧情文案，五种各有独立小故事；介绍里的旧称全部更新，测试关标题改为Dinoseeker Test。原来其他语言自定义部分的英文写法保持一致。
+专属召唤逻辑在lib里按TypeName识别，本次也将原生识别逻辑同步改为dino_seeker_1～4。只改资源而不换lib会使专属型错误退回随机召唤，所以必须同时更新lib和OBB。
+
+安装：
+1. 已安装29.10的，备份APK/OBB，从APK取出lib/arm64-v8a/libPVZ2.so。
+2. 本地打开Native-29p10p1/打开生成29.10.1库.html，选择当前库生成新libPVZ2.so；或python patch.py 输入库 输出库。页面完全本地处理，按SHA256检查输入，不覆盖原输入。
+3. 将生成的lib放回APK同目录，按此前方式签名安装。
+4. 本包Overlay/Packet/Packages.rsgp覆盖到已解包OBB的同名位置，保留其他文件并重新打包。此次无需更换贴图、动画或StructInfo。
+5. 结束旧进程，重新打开图鉴和测试关。
+
+生成器也接受登记的29.9/29.9.1/29.9.2库，但本小包只含Packages资源，若还没安装29.10的黑白恐龙资源，必须先合并29.10完整包的Overlay，再覆盖本小包的Packages；不能只装本包。
+
+保留1800血、第九列入场首发、随后30秒、啃食延期、四种专属型首发和后续固定召唤、黑白召唤恐龙完成一次技能后退场、普通恐龙原版行为、图鉴血量显示及所有既有植物/卡槽/关卡内容。
+
+验证：六种语言名称及描述、全部五种新别名和TypeName、图鉴排序及测试关出怪引用；所有改动反向替换后与29.10数据完全一致；真实ARM64短串/长串TypeName识别、专属型首发和后续固定召唤、30秒/啃食延期；五个恐龙技能结束回调与四种退场状态、普通类型行为保留；UTF32图鉴回归；四种输入补丁输出一致及错误/重复输入保护；ZIP CRC和SHA256。未进行安卓实机验证。
