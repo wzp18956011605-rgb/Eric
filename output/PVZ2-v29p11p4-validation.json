@@ -1,0 +1,55 @@
+{
+  "version": "29.11.4",
+  "passed": true,
+  "requires_obb": "29.11.3",
+  "requires_lib": "29.11.1 unchanged",
+  "only_three_private_megagatling_card_rectangles_changed": true,
+  "checks": [
+    {
+      "resolution": 384,
+      "only_changed_rectangle": {
+        "resource": "IMAGE_UI_PACKETS_MEGAGATLING",
+        "rect": [
+          368,
+          706,
+          60,
+          39
+        ]
+      },
+      "old_bamboo_card_replaced_by_29p4_premium_leaf_gold_frame": true,
+      "all_other_sprite_rectangles_and_pixels_preserved": true,
+      "atlas_layout_metadata_unchanged": true
+    },
+    {
+      "resolution": 768,
+      "only_changed_rectangle": {
+        "resource": "IMAGE_UI_PACKETS_MEGAGATLING",
+        "rect": [
+          366,
+          1297,
+          119,
+          78
+        ]
+      },
+      "old_bamboo_card_replaced_by_29p4_premium_leaf_gold_frame": true,
+      "all_other_sprite_rectangles_and_pixels_preserved": true,
+      "atlas_layout_metadata_unchanged": true
+    },
+    {
+      "resolution": 1536,
+      "only_changed_rectangle": {
+        "resource": "IMAGE_UI_PACKETS_MEGAGATLING",
+        "rect": [
+          1666,
+          2560,
+          238,
+          156
+        ]
+      },
+      "old_bamboo_card_replaced_by_29p4_premium_leaf_gold_frame": true,
+      "all_other_sprite_rectangles_and_pixels_preserved": true,
+      "atlas_layout_metadata_unchanged": true
+    }
+  ],
+  "android_runtime_tested": false
+}
