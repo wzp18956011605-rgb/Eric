@@ -1,0 +1,122 @@
+{
+  "version": "29.12",
+  "status": "experimental",
+  "native": {
+    "passed": true,
+    "unicorn": [
+      {
+        "load_bias": "0x0",
+        "death_explosion_once": true,
+        "single_contact_plant": true,
+        "revived_type_replacement": true,
+        "second_death_not_intercepted": true,
+        "emp_revival_only": true,
+        "non_cyborg_delegates": true,
+        "states_registered": true,
+        "fatal_shim_register_preservation": true
+      },
+      {
+        "load_bias": "0x7100000000",
+        "death_explosion_once": true,
+        "single_contact_plant": true,
+        "revived_type_replacement": true,
+        "second_death_not_intercepted": true,
+        "emp_revival_only": true,
+        "non_cyborg_delegates": true,
+        "states_registered": true,
+        "fatal_shim_register_preservation": true
+      }
+    ],
+    "android_runtime_tested": false
+  },
+  "assets": {
+    "passed": true,
+    "models": {
+      "normal": {
+        "frame_count": 656,
+        "labels": {
+          "0": "idle",
+          "63": "walk",
+          "153": "eat",
+          "412": "die",
+          "496": "spawn",
+          "655": "particles"
+        },
+        "bitmap_count": 63,
+        "filters_not_baked": [
+          "GlowFilter"
+        ]
+      },
+      "revived": {
+        "frame_count": 704,
+        "labels": {
+          "0": "idle",
+          "63": "walk",
+          "153": "eat",
+          "412": "die",
+          "467": "particles",
+          "468": "grab_intro",
+          "513": "grab_idle",
+          "563": "drop",
+          "593": "grab_die",
+          "654": "grab_explosion"
+        },
+        "bitmap_count": 53,
+        "filters_not_baked": []
+      }
+    },
+    "three_resolutions": true,
+    "parent_atlases_before_children": true,
+    "runtime_tested": false
+  },
+  "data": {
+    "passed": true,
+    "initial_hp": 1200,
+    "revived_hp": 1000,
+    "existing_objects_and_strings_unchanged": true,
+    "existing_levels_unchanged": true,
+    "portraits": [
+      {
+        "res": 384,
+        "existing_texture_files_byte_unchanged": true,
+        "new_atlas_size": 64,
+        "new_rect": [
+          2,
+          2,
+          33,
+          49
+        ],
+        "texture_table_indices_match_structinfo": true
+      },
+      {
+        "res": 768,
+        "existing_texture_files_byte_unchanged": true,
+        "new_atlas_size": 128,
+        "new_rect": [
+          2,
+          2,
+          66,
+          98
+        ],
+        "texture_table_indices_match_structinfo": true
+      },
+      {
+        "res": 1536,
+        "existing_texture_files_byte_unchanged": true,
+        "new_atlas_size": 256,
+        "new_rect": [
+          2,
+          2,
+          132,
+          196
+        ],
+        "texture_table_indices_match_structinfo": true
+      }
+    ],
+    "parents_before_children": true,
+    "android_runtime_tested": false
+  },
+  "python_and_browser_patch_verified": true,
+  "android_runtime_tested": false,
+  "native_output_sha256": "65112b4082dc874d9d6ab201e6e479cb6d5099dd8ca08f5b951d8f4d5bd0e4ec"
+}
