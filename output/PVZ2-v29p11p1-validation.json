@@ -11,5 +11,9 @@
   "crash_cause_confirmed": false,
   "patch_python_verified": true,
   "patch_javascript_verified": true,
-  "user_runtime_result": "Startup crash persists after 29.11.1 native trial"
+  "user_runtime_result": "Startup crash persists after 29.11.1 native trial",
+  "subsequent_user_isolation": {
+    "config_rollback_only": "crash persists",
+    "config_and_resource_rollback_same_lib": "boots"
+  }
 }

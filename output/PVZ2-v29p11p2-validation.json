@@ -1,0 +1,84 @@
+{
+  "version": "29.11.2",
+  "passed": true,
+  "scope": "Resource atlas registration order repair; reapply independent Sweet Pea/Hot Date data after diagnostics",
+  "user_isolation_evidence": {
+    "config_rollback_only": "crash persists",
+    "config_plus_resource_rollback_with_same_29p11p1_lib": "boots"
+  },
+  "native_code_evidence": {
+    "post_read_function_va": "0x16bcdc0",
+    "parent_name_field": "object+0xa0",
+    "parent_resolved_during_per_resource_post_read": true,
+    "missing_parent_can_reach_null_dereference": "parentObject+0x19"
+  },
+  "changes": [
+    {
+      "group": "UI_SeedPackets_1536",
+      "invalid_forward_parent_references_before": [
+        {
+          "index": 84,
+          "id": "IMAGE_UI_PACKETS_HOTDATE",
+          "parent": "ATLASIMAGE_ATLAS_UI_RESTORED_HOTDATE_1536"
+        }
+      ],
+      "all_atlas_parents_registered_before_children_after": true,
+      "resource_definitions_unchanged": true
+    },
+    {
+      "group": "UI_SeedPackets_384",
+      "invalid_forward_parent_references_before": [
+        {
+          "index": 84,
+          "id": "IMAGE_UI_PACKETS_HOTDATE",
+          "parent": "ATLASIMAGE_ATLAS_UI_RESTORED_HOTDATE_384"
+        },
+        {
+          "index": 242,
+          "id": "IMAGE_UI_PACKETS_SWEETPEA",
+          "parent": "ATLASIMAGE_ATLAS_UI_RESTORED_HOTDATE_384"
+        }
+      ],
+      "all_atlas_parents_registered_before_children_after": true,
+      "resource_definitions_unchanged": true
+    },
+    {
+      "group": "UI_SeedPackets_768",
+      "invalid_forward_parent_references_before": [
+        {
+          "index": 84,
+          "id": "IMAGE_UI_PACKETS_HOTDATE",
+          "parent": "ATLASIMAGE_ATLAS_UI_RESTORED_HOTDATE_768"
+        }
+      ],
+      "all_atlas_parents_registered_before_children_after": true,
+      "resource_definitions_unchanged": true
+    }
+  ],
+  "all_other_overlay_bytes_identical_to_29p11": true,
+  "physical_atlas_indices_dimensions_and_rgba_lengths_checked": true,
+  "lib_update_required": false,
+  "requires_lib": "29.11.1 matching ARM64 library",
+  "android_runtime_tested": false,
+  "native_parent_block_test": {
+    "passed": true,
+    "scope": "Executes original native parent attribute read block; weak-reference cleanup replaced with no-op return; does not simulate complete ResourceManager or Android startup",
+    "cases": [
+      {
+        "parent_exists": false,
+        "faults": [
+          {
+            "address": "0x19",
+            "pc": "0x16bd06c"
+          }
+        ],
+        "reached_next_block": false
+      },
+      {
+        "parent_exists": true,
+        "faults": [],
+        "reached_next_block": true
+      }
+    ]
+  }
+}
