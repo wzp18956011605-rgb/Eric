@@ -1,0 +1,99 @@
+{
+  "version": "29.11.3",
+  "passed": true,
+  "sweetpea_reference": "RTID(sweetpea@PlantTypes)",
+  "hotdate_reference": "RTID(hotdate@PlantTypes)",
+  "independent_mapping_unchanged": true,
+  "both_premium_card_style_matches_cactus": true,
+  "tail_order": [
+    "hollyknight",
+    "pumpkin",
+    "imitater",
+    "megagatling",
+    "sweetpea"
+  ],
+  "gameplay_levels_and_rewards_byte_unchanged": true,
+  "StructInfo_byte_identical_to_known_booting_baseline": true,
+  "no_added_texture_paths_or_dimensions": true,
+  "cards": [
+    {
+      "resolution": 384,
+      "placements": [
+        {
+          "plant": "hotdate",
+          "atlas": "ATLASIMAGE_ATLAS_UI_SEEDPACKETS_384_00",
+          "rect": [
+            20,
+            697,
+            30,
+            35
+          ]
+        },
+        {
+          "plant": "sweetpea",
+          "atlas": "ATLASIMAGE_ATLAS_UI_SEEDPACKETS_384_00",
+          "rect": [
+            283,
+            709,
+            36,
+            31
+          ]
+        }
+      ],
+      "all_existing_sprite_rectangles_protected": true,
+      "other_texture_pixels_identical": true,
+      "texture_table_names_dimensions_offsets_indices_identical_to_working_baseline": true,
+      "discarded_small_atlas": [
+        "ATLASIMAGE_ATLAS_UI_RESTORED_HOTDATE_384"
+      ],
+      "parents_before_children": true
+    },
+    {
+      "resolution": 768,
+      "placements": [
+        {
+          "plant": "hotdate",
+          "atlas": "ATLASIMAGE_ATLAS_UI_SEEDPACKETS_768_00",
+          "rect": [
+            745,
+            1079,
+            61,
+            70
+          ]
+        }
+      ],
+      "all_existing_sprite_rectangles_protected": true,
+      "other_texture_pixels_identical": true,
+      "texture_table_names_dimensions_offsets_indices_identical_to_working_baseline": true,
+      "discarded_small_atlas": [
+        "ATLASIMAGE_ATLAS_UI_RESTORED_HOTDATE_768"
+      ],
+      "parents_before_children": true
+    },
+    {
+      "resolution": 1536,
+      "placements": [
+        {
+          "plant": "hotdate",
+          "atlas": "ATLASIMAGE_ATLAS_UI_SEEDPACKETS_1536_00",
+          "rect": [
+            289,
+            2125,
+            121,
+            139
+          ]
+        }
+      ],
+      "all_existing_sprite_rectangles_protected": true,
+      "other_texture_pixels_identical": true,
+      "texture_table_names_dimensions_offsets_indices_identical_to_working_baseline": true,
+      "discarded_small_atlas": [
+        "ATLASIMAGE_ATLAS_UI_RESTORED_HOTDATE_1536"
+      ],
+      "parents_before_children": true
+    }
+  ],
+  "lib_update_required": false,
+  "requires_lib": "29.11.1",
+  "android_runtime_tested": false
+}
