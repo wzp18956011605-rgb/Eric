@@ -1,0 +1,99 @@
+{
+  "version": "29.12.3",
+  "direct_upgrade_from": "29.11.4",
+  "native_same_as_29_12_2": true,
+  "native": {
+    "passed": true,
+    "unicorn": [
+      {
+        "load_bias": "0x0",
+        "death_explosion_once": true,
+        "single_contact_plant": true,
+        "revived_type_replacement": true,
+        "second_death_not_intercepted": true,
+        "emp_return_fly_and_blast": true,
+        "rightmost_column_x_744": true,
+        "paused_flight_does_not_move": true,
+        "zombie_query_only": true,
+        "rectangular_3x3_bounds": true,
+        "damage_1200_once": true,
+        "non_cyborg_delegates": true,
+        "states_registered": true,
+        "fatal_shim_register_preservation": true
+      },
+      {
+        "load_bias": "0x7100000000",
+        "death_explosion_once": true,
+        "single_contact_plant": true,
+        "revived_type_replacement": true,
+        "second_death_not_intercepted": true,
+        "emp_return_fly_and_blast": true,
+        "rightmost_column_x_744": true,
+        "paused_flight_does_not_move": true,
+        "zombie_query_only": true,
+        "rectangular_3x3_bounds": true,
+        "damage_1200_once": true,
+        "non_cyborg_delegates": true,
+        "states_registered": true,
+        "fatal_shim_register_preservation": true
+      }
+    ],
+    "android_runtime_tested": false
+  },
+  "garden": {
+    "alias": "sweetpea",
+    "independent_id": 192,
+    "sprout_weight": 50,
+    "standard_plant_not_treasure_not_water": true,
+    "duration_seconds": 12600,
+    "boosts_preserved": true,
+    "existing_other_plant_objects_unchanged": true,
+    "requires_unlocked_plant_as_native_rules": true,
+    "native_selector_test": {
+      "passed": true,
+      "executed_original_garden_random_selector": "0x1206ee0",
+      "executed_real_name_validity_and_name_to_id_hooks": true,
+      "owned_plant_fixture": [
+        "peashooter",
+        "hotdate",
+        "sweetpea"
+      ],
+      "ids": [
+        1,
+        122,
+        192
+      ],
+      "positive_weight_each": 50,
+      "boundary_rolls": [
+        0,
+        49,
+        50,
+        99,
+        100,
+        149
+      ],
+      "results": {
+        "1": 2,
+        "122": 2,
+        "192": 2
+      },
+      "profile_resource_and_rng_services_stubbed": true,
+      "sweetpea_id192_selected_without_stock_enumeration_expansion": true,
+      "android_runtime_tested": false
+    }
+  },
+  "level": {
+    "path": "future_cyborg_test",
+    "after": "future25",
+    "map_display": 26,
+    "waves": 8,
+    "total_cyborgs": 22,
+    "only_spawn": "zcorp_cyborg",
+    "preset": "empeach",
+    "existing_world_nodes_and_islands_unchanged": true,
+    "packet_manifest_and_structinfo_registered": true,
+    "all_local_refs_resolve": true,
+    "all_existing_levels_byte_unchanged": true
+  },
+  "android_runtime_tested": false
+}
