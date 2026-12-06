@@ -1,0 +1,1264 @@
+{
+  "passed": true,
+  "real_almanac_native_formatter_and_UTF32_constructor_executed": true,
+  "entries": 208,
+  "values": [
+    {
+      "type": "tutorial",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "tutorial_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "tutorial_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "tutorial_armor4",
+      "old_sum": 2390.0,
+      "corrected": "2390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "tutorial_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "tutorial_flag_veteran",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "tutorial_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "tutorial_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "vase_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "mummy",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "mummy_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "mummy_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "mummy_armor4",
+      "old_sum": 2390.0,
+      "corrected": "2390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "mummy_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "mummy_flag_veteran",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "ra",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "camel_almanac",
+      "old_sum": 170,
+      "corrected": "170",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "explorer",
+      "old_sum": 250,
+      "corrected": "250",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "explorer_veteran",
+      "old_sum": 650,
+      "corrected": "650",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "tomb_raiser",
+      "old_sum": 380,
+      "corrected": "380",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pharaoh",
+      "old_sum": 1490.0,
+      "corrected": "1490",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "egypt_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "egypt_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_egypt",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_armor4",
+      "old_sum": 2390.0,
+      "corrected": "2390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_flag_veteran",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "swashbuckler",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "seagull",
+      "old_sum": 270,
+      "corrected": "270",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pelican",
+      "old_sum": 270,
+      "corrected": "270",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "barrelroller",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "cannon",
+      "old_sum": 600,
+      "corrected": "600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_captain",
+      "old_sum": 420,
+      "corrected": "420",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_captain_parrot",
+      "old_sum": 300,
+      "corrected": "300",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "pirate_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_pirate",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "cowboy",
+      "old_sum": 290.0,
+      "corrected": "190",
+      "pass_through_armor_skipped": 1
+    },
+    {
+      "type": "cowboy_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "cowboy_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "cowboy_armor4",
+      "old_sum": 2390.0,
+      "corrected": "2390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "cowboy_flag",
+      "old_sum": 290.0,
+      "corrected": "190",
+      "pass_through_armor_skipped": 1
+    },
+    {
+      "type": "cowboy_flag_veteran",
+      "old_sum": 450.0,
+      "corrected": "350",
+      "pass_through_armor_skipped": 1
+    },
+    {
+      "type": "prospector",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "piano",
+      "old_sum": 840,
+      "corrected": "840",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "poncho",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "chicken_farmer",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "chicken",
+      "old_sum": 1,
+      "corrected": "1",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "west_bull",
+      "old_sum": 1300,
+      "corrected": "1300",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "west_bull_veteran",
+      "old_sum": 1400,
+      "corrected": "1400",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "west_bullrider",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "cowboy_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_cowboy",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "treasureyeti",
+      "old_sum": 700,
+      "corrected": "700",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_armor4",
+      "old_sum": 2390.0,
+      "corrected": "2390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_flag_veteran",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_jetpack",
+      "old_sum": 320,
+      "corrected": "320",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_jetpack_veteran",
+      "old_sum": 390,
+      "corrected": "390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_protector",
+      "old_sum": 500,
+      "corrected": "500",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_imp",
+      "old_sum": 270,
+      "corrected": "270",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "mech_cone",
+      "old_sum": 2500,
+      "corrected": "2500",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "disco_mech",
+      "old_sum": 2000,
+      "corrected": "2000",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_jetpack_disco",
+      "old_sum": 320,
+      "corrected": "320",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "football_mech",
+      "old_sum": 2000,
+      "corrected": "2000",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "future_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_future",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_armor3",
+      "old_sum": 3390.0,
+      "corrected": "1790",
+      "pass_through_armor_skipped": 1
+    },
+    {
+      "type": "dark_armor4",
+      "old_sum": 1790.0,
+      "corrected": "1790",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_juggler",
+      "old_sum": 420,
+      "corrected": "420",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_wizard",
+      "old_sum": 490,
+      "corrected": "490",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_king",
+      "old_sum": 1000,
+      "corrected": "1000",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_pope",
+      "old_sum": 6000,
+      "corrected": "6000",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dark_imp_dragon",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_dark",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_fem",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_fem_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_fem_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_snorkel",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_surfer",
+      "old_sum": 1750.0,
+      "corrected": "1050",
+      "pass_through_armor_skipped": 1
+    },
+    {
+      "type": "beach_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_fisherman",
+      "old_sum": 1000,
+      "corrected": "1000",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "beach_octopus",
+      "old_sum": 910,
+      "corrected": "910",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_beach",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_armor3",
+      "old_sum": 1790.0,
+      "corrected": "1790",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_hunter",
+      "old_sum": 700,
+      "corrected": "700",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_dodo",
+      "old_sum": 490,
+      "corrected": "490",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_troglobite",
+      "old_sum": 470,
+      "corrected": "470",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_weaselhoarder",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_weasel",
+      "old_sum": 40,
+      "corrected": "40",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "iceage_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_iceage",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_lostpilot",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_excavator",
+      "old_sum": 351.0,
+      "corrected": "351",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_jane",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_bug",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_impporter",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_relichunter",
+      "old_sum": 760,
+      "corrected": "760",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "lostcity_crystalskull",
+      "old_sum": 250,
+      "corrected": "250",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_lostcity",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_punk",
+      "old_sum": 250,
+      "corrected": "250",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_glitter",
+      "old_sum": 490,
+      "corrected": "490",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_mc",
+      "old_sum": 250,
+      "corrected": "250",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_breakdancer",
+      "old_sum": 250,
+      "corrected": "250",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_arcade",
+      "old_sum": 490,
+      "corrected": "490",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_8bit",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "eighties_boombox",
+      "old_sum": 250,
+      "corrected": "250",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_eighties",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_armor3",
+      "old_sum": 1990.0,
+      "corrected": "1990",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_armor4",
+      "old_sum": 2390.0,
+      "corrected": "2390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_flag_veteran",
+      "old_sum": 350,
+      "corrected": "350",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_imp",
+      "old_sum": 100,
+      "corrected": "100",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_gargantuar",
+      "old_sum": 5400,
+      "corrected": "5400",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_bully",
+      "old_sum": 1100,
+      "corrected": "1100",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_seeker",
+      "old_sum": 1800,
+      "corrected": "1800",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_seeker_1",
+      "old_sum": 1800,
+      "corrected": "1800",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_seeker_2",
+      "old_sum": 1800,
+      "corrected": "1800",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_seeker_3",
+      "old_sum": 1800,
+      "corrected": "1800",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_seeker_4",
+      "old_sum": 1800,
+      "corrected": "1800",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "dino_bully_veteran",
+      "old_sum": 2470,
+      "corrected": "2470",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_dino",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "modern_newspaper",
+      "old_sum": 1260.0,
+      "corrected": "1260",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "newspaper_veteran",
+      "old_sum": 2290.0,
+      "corrected": "2290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "modern_balloon",
+      "old_sum": 900.0,
+      "corrected": "900",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "modern_allstar",
+      "old_sum": 1100,
+      "corrected": "1100",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "modern_superfanimp",
+      "old_sum": 270,
+      "corrected": "270",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "general_treadmill_phase3",
+      "old_sum": 15000,
+      "corrected": "15000",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "general_zmech_phase3",
+      "old_sum": 14000,
+      "corrected": "14000",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "caketank",
+      "old_sum": 3330,
+      "corrected": "3330",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "imppear_imp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_armor3",
+      "old_sum": 2140.0,
+      "corrected": "2140",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_armor4",
+      "old_sum": 2390.0,
+      "corrected": "2390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_healer",
+      "old_sum": 555,
+      "corrected": "555",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_shield_almanac",
+      "old_sum": 170,
+      "corrected": "170",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_gargantuar",
+      "old_sum": 5400.0,
+      "corrected": "5400",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_imp",
+      "old_sum": 270,
+      "corrected": "270",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_ballista",
+      "old_sum": 2500,
+      "corrected": "2500",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "roman_medusa",
+      "old_sum": 750,
+      "corrected": "750",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "general_caesar_phase3",
+      "old_sum": 18000,
+      "corrected": "18000",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_imp",
+      "old_sum": 1100,
+      "corrected": "1100",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_gargantuar",
+      "old_sum": 2100,
+      "corrected": "2100",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_cyborg",
+      "old_sum": 900,
+      "corrected": "450",
+      "pass_through_armor_skipped": 1
+    },
+    {
+      "type": "zcorp_fem",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_fem_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_fem_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_consultant",
+      "old_sum": 460,
+      "corrected": "460",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_helpdesk",
+      "old_sum": 1200.0,
+      "corrected": "1200",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zcorp_racer_chair",
+      "old_sum": 1300,
+      "corrected": "1300",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_armor1",
+      "old_sum": 560.0,
+      "corrected": "560",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_armor2",
+      "old_sum": 1290.0,
+      "corrected": "1290",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_armor4",
+      "old_sum": 2390.0,
+      "corrected": "2390",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_flag",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_cannon",
+      "old_sum": 1200,
+      "corrected": "1200",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_imp",
+      "old_sum": 1490.0,
+      "corrected": "1490",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_imp_twins",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_gargantuar",
+      "old_sum": 3600,
+      "corrected": "3600",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_imp_split",
+      "old_sum": 190,
+      "corrected": "190",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_magician",
+      "old_sum": 555,
+      "corrected": "555",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_firebreather",
+      "old_sum": 625,
+      "corrected": "625",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "carnie_stiltwalker",
+      "old_sum": 900.0,
+      "corrected": "900",
+      "pass_through_armor_skipped": 0
+    },
+    {
+      "type": "zombossmech_circus",
+      "old_sum": 0,
+      "corrected": "Average",
+      "pass_through_armor_skipped": 0
+    }
+  ],
+  "boss_plant_speed_and_other_stats_preserved": true,
+  "passdamage_flag_mask": 8,
+  "passdamage_flag_field": "ArmorPropertySheet+0x5c",
+  "only_display_changed_not_damage": true,
+  "android_runtime_tested": false,
+  "version": "29.13.3",
+  "python_and_browser_patch_verified": true,
+  "input_sha256": "60ee13d5297aa60b72633d16157f7ed9887e5d91754eb66d7be12d67d11b2041",
+  "output_sha256": "265527b75ca2ba694ab0bb3219e21315b960448bb818b006cf407dbab61b02c2"
+}
