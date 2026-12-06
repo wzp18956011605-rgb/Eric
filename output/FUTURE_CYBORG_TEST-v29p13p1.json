@@ -1,0 +1,269 @@
+{
+  "#comment": "Cyborg only test after Far Future Zomboss; unique level path",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "遥远未来·生化人试炼",
+        "LevelNumber": 26,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(FutureMowers@LevelModules)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(NewWaves@CurrentLevel)"
+        ],
+        "MusicType": "MiniGame_A",
+        "Name": "遥远未来·生化人试炼",
+        "NormalPresentTable": "future_normal_01",
+        "ShinyPresentTable": "future_shiny_01",
+        "StageModule": "RTID(FutureStage@LevelModules)",
+        "StartingSun": 500,
+        "ForceToWorldMap": true,
+        "RepeatPlayForceToWorldMap": true
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser",
+        "PresetPlantList": [
+          {
+            "PlantType": "empeach",
+            "Level": -1
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "NewWaves"
+      ],
+      "objclass": "WaveManagerModuleProperties",
+      "objdata": {
+        "WaveManagerProps": "RTID(WaveManagerProps@CurrentLevel)"
+      }
+    },
+    {
+      "aliases": [
+        "WaveManagerProps"
+      ],
+      "objclass": "WaveManagerProperties",
+      "objdata": {
+        "FlagWaveInterval": 4,
+        "WaveCount": 8,
+        "WaveSpendingPointIncrement": 0,
+        "WaveSpendingPoints": 0,
+        "Waves": [
+          [
+            "RTID(CyborgWave1@CurrentLevel)"
+          ],
+          [
+            "RTID(CyborgWave2@CurrentLevel)"
+          ],
+          [
+            "RTID(CyborgWave3@CurrentLevel)"
+          ],
+          [
+            "RTID(CyborgWave4@CurrentLevel)"
+          ],
+          [
+            "RTID(CyborgWave5@CurrentLevel)"
+          ],
+          [
+            "RTID(CyborgWave6@CurrentLevel)"
+          ],
+          [
+            "RTID(CyborgWave7@CurrentLevel)"
+          ],
+          [
+            "RTID(CyborgWave8@CurrentLevel)"
+          ]
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CyborgWave1"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Row": "2",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CyborgWave2"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Row": "0",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CyborgWave3"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Row": "1",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CyborgWave4"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Row": "0",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CyborgWave5"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Row": "1",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CyborgWave6"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Row": "0",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CyborgWave7"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 0,
+        "Zombies": [
+          {
+            "Row": "1",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CyborgWave8"
+      ],
+      "objclass": "SpawnZombiesJitteredWaveActionProps",
+      "objdata": {
+        "AdditionalPlantfood": 1,
+        "Zombies": [
+          {
+            "Row": "0",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "1",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "2",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "3",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          },
+          {
+            "Row": "4",
+            "Type": "RTID(zcorp_cyborg@ZombieTypes)"
+          }
+        ]
+      }
+    }
+  ],
+  "version": 1
+}
