@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "imported_objects": 34,
+  "all_rtids_resolve": true,
+  "existing_non_cyborg_objects_preserved": true,
+  "existing_levels_byte_identical": true,
+  "old_cyborg_types_props_assets_and_skill_hooks_removed": true,
+  "no_donor_global_monkey_swap_imported": true,
+  "same_level_reference": "RTID(zcorp_cyborg@ZombieTypes)",
+  "donor_balance_preserved": {
+    "initial_body_hp": 450,
+    "initial_brick_armor": 450,
+    "revived_body_hp": 950,
+    "emp_explosion_damage": 200,
+    "emp_explosion_radius": 2.0
+  },
+  "assets": {
+    "passed": true,
+    "pams": 10,
+    "images": 235,
+    "source_frames_labels_rig_names_commands_preserved": true,
+    "private_image_ids_avoid_existing_art_changes": true,
+    "three_resolutions": true,
+    "parents_before_children": true,
+    "removed_old_groups": [
+      "ZombieZcorpCyborgGroup",
+      "ZombieZcorpCyborgGroup_1536",
+      "ZombieZcorpCyborgGroup_384",
+      "ZombieZcorpCyborgGroup_768",
+      "ZombieZcorpCyborgGroup_Common"
+    ],
+    "added_audio": [
+      "ZombieFutureCyborgAudio"
+    ],
+    "old_plant_cards_unchanged": true,
+    "android_runtime_tested": false
+  },
+  "native": {
+    "passed": true,
+    "cases": [
+      {
+        "bias": "0x0",
+        "type": "zcorp_cyborg",
+        "long_string": false,
+        "spawn_name": "zcorp_cyborg_intro"
+      },
+      {
+        "bias": "0x0",
+        "type": "zcorp_cyborg",
+        "long_string": true,
+        "spawn_name": "zcorp_cyborg_intro"
+      },
+      {
+        "bias": "0x0",
+        "type": "carnie_armor4",
+        "long_string": false,
+        "spawn_name": "carnie_monkey"
+      },
+      {
+        "bias": "0x0",
+        "type": "carnie_monkey",
+        "long_string": false,
+        "spawn_name": "carnie_monkey"
+      },
+      {
+        "bias": "0x0",
+        "type": "zcorp_cyborg_intro",
+        "long_string": true,
+        "spawn_name": "carnie_monkey"
+      },
+      {
+        "bias": "0x7100000000",
+        "type": "zcorp_cyborg",
+        "long_string": false,
+        "spawn_name": "zcorp_cyborg_intro"
+      },
+      {
+        "bias": "0x7100000000",
+        "type": "zcorp_cyborg",
+        "long_string": true,
+        "spawn_name": "zcorp_cyborg_intro"
+      },
+      {
+        "bias": "0x7100000000",
+        "type": "carnie_armor4",
+        "long_string": false,
+        "spawn_name": "carnie_monkey"
+      },
+      {
+        "bias": "0x7100000000",
+        "type": "carnie_monkey",
+        "long_string": false,
+        "spawn_name": "carnie_monkey"
+      },
+      {
+        "bias": "0x7100000000",
+        "type": "zcorp_cyborg_intro",
+        "long_string": true,
+        "spawn_name": "carnie_monkey"
+      }
+    ],
+    "registers_flags_and_original_load_preserved": true,
+    "android_tested": false
+  },
+  "localization": {
+    "font_support_imported": true,
+    "changed_font": [
+      "PRIMEFONTS\\FBUSV8C5EI.TTF"
+    ],
+    "cjk_glyphs": 6763,
+    "cyborg_strings_localized": {
+      "ZOMBIE_ZCORP_CYBORG": "生化人",
+      "ZOMBIE_ZCORP_CYBORG_DESCRIPTION_HEADER": "首次被击败后回收部件，再由吸铁石带着重组后的身体返回。黄桃能够干扰回收过程，触发特殊退场爆炸。只能重组一次。",
+      "ZOMBIE_ZCORP_CYBORG_DESCRIPTION": "公司承诺为他提供终身维护。他后来才发现，合同里没有写清楚“终身”到底是指哪一次。",
+      "ZOMBIE_ZCORP_VENGEFUL_CYBORG": "重组生化人",
+      "ZOMBIE_ZCORP_VENGEFUL_CYBORG_DESCRIPTION_HEADER": "已经完成一次重组，无法再次复活。",
+      "ZOMBIE_ZCORP_VENGEFUL_CYBORG_DESCRIPTION": "新的身体已经到位，头发仍在等待补发。"
+    },
+    "locales": [
+      "PACKAGES\\LAWNSTRINGS-DE-DE.RTON",
+      "PACKAGES\\LAWNSTRINGS-EN-US.RTON",
+      "PACKAGES\\LAWNSTRINGS-ES-ES.RTON",
+      "PACKAGES\\LAWNSTRINGS-FR-FR.RTON",
+      "PACKAGES\\LAWNSTRINGS-IT-IT.RTON",
+      "PACKAGES\\LAWNSTRINGS-PT-BR.RTON"
+    ],
+    "donor_full_chinese_menu_text_present": false,
+    "donor_chinese_values_in_en_us": 10,
+    "donor_other_languages_chinese_values": 0,
+    "complete_translation_requires_additional_source": true,
+    "invalid_donor_audio_groups_removed": []
+  },
+  "android_runtime_tested": false,
+  "version": "29.13 donor configuration trial",
+  "complete_chinese_translation": false,
+  "requires_additional_translation_source": true,
+  "native_output_sha256": "60ee13d5297aa60b72633d16157f7ed9887e5d91754eb66d7be12d67d11b2041",
+  "patch_three_inputs_python_and_browser_verified": true
+}
