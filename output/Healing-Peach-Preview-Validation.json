@@ -1,0 +1,71 @@
+{
+  "source_repository": "https://github.com/969981/PVZ2_Resources",
+  "source_revision": "deb65c073ec2e992c01dfe9defedd07070328d41",
+  "source_region_and_version": "CHN 4.2.8",
+  "plant_type": "peach",
+  "PAM_sha256": "b043c8e01bcf1c969abe25c97ae2d6a38631249c6b593fae7bd7adfb8d61b9b0",
+  "atlas_sha256": "88de806f33d65ae6c63cc986a17abcf8a2482ba2993eb4750eace98d7e27ee9b",
+  "all_34_images_resolved": true,
+  "PAM_frames": 409,
+  "PAM_FPS": 30,
+  "labels": [
+    [
+      0,
+      60,
+      "待机"
+    ],
+    [
+      60,
+      124,
+      "治疗动作"
+    ],
+    [
+      124,
+      138,
+      "大招起手"
+    ],
+    [
+      138,
+      260,
+      "大招"
+    ],
+    [
+      260,
+      320,
+      "大招循环"
+    ],
+    [
+      320,
+      349,
+      "大招收尾"
+    ],
+    [
+      349,
+      409,
+      "浇水动作"
+    ]
+  ],
+  "costume_layers_hidden": [
+    "custom_01",
+    "custom_02",
+    "_custom"
+  ],
+  "main_transform_constant_all_frames": true,
+  "additive_glow_layers_composited": true,
+  "MP4_frames": 409,
+  "preview_only_not_added_to16p21": true,
+  "original_assets_not_modified": true,
+  "in_game_recording": false,
+  "renderer_note": "PAM transforms, per-frame image/color changes and authored additive glow replayed offline; engine-triggered gameplay particles and healing targets are not simulated.",
+  "PAM_source_SHA_matches_public_parsed_record": true,
+  "atlas_SHA_matches_pinned_remote_PNG": true,
+  "clipping_rect_commands": 0,
+  "nondefault_nested_timescale_commands": 0,
+  "all_6_nested_sprites_are_single_frame": true,
+  "preview_playback_note": "Authored clips are presented sequentially; game stop/loop triggers are replaced by chapter playback for preview.",
+  "output_sha256": {
+    "Healing-Peach-Animation-Preview.mp4": "74082dfe2d38a76cd0531da3be1552f269a48382db47d1f211eb06a741de9c69",
+    "Healing-Peach-Animation-Preview.gif": "b70ce605ff8bac5db2cea718cb082a6251581319db6adc770cbcca2f64878ed8",
+    "Healing-Peach-Preview.png": "b30566d08b989a7f6036f611bea9849e5aefff396922bca4ca770524cc16ad25"
+  }
+}
